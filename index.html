@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 25: Conditional Sentences — 100-Minute Interactive University Lesson</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .stage-animate {
+      animation: fadeSlideIn 0.28s ease-out forwards;
+    }
+    @keyframes votePop {
+      0% { transform: scale(1); }
+      40% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+    .vote-pop {
+      animation: votePop 0.25s ease-out;
+    }
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px); }
+      40% { transform: translateX(6px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+    .shake-wrong {
+      animation: gentleShake 0.35s ease-in-out;
+    }
+    /* Verb highlight styling */
+    .verb-token {
+      transition: all 0.25s ease;
+      border-radius: 0.375rem;
+      padding: 0 0.15rem;
+    }
+    .verbs-highlighted .verb-teal {
+      background-color: #ccfbf1;
+      color: #0f766e;
+      padding: 0.1rem 0.45rem;
+      font-weight: 800;
+      box-shadow: 0 0 0 2px #14b8a6;
+    }
+    .verbs-highlighted .verb-rose {
+      background-color: #ffe4e6;
+      color: #be123c;
+      padding: 0.1rem 0.45rem;
+      font-weight: 800;
+      box-shadow: 0 0 0 2px #f43f5e;
+    }
+    .verbs-highlighted-s2 .verb-s2 {
+      background-color: #ccfbf1;
+      color: #0f766e;
+      padding: 0.1rem 0.45rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 0 0 2px #14b8a6;
+    }
+    .verbs-highlighted-zero .verb-zero {
+      background-color: #fef3c7;
+      color: #92400e;
+      padding: 0.1rem 0.45rem;
+      border-radius: 0.375rem;
+      font-weight: 800;
+      box-shadow: 0 0 0 2px #f59e0b;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- ==================== STICKY TOP HEADER (5 MODULES = 100 MINS) ==================== -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+      <div class="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-3">
+        <!-- Brand / Lesson Title -->
+        <div class="flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm shrink-0">
+              IF
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <h1 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight leading-tight">
+                  Lesson 25: Conditional Sentences
+                </h1>
+                <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                  100 Mins
+                </span>
+              </div>
+              <p class="text-xs font-medium text-slate-500">
+                University English Grammar &bull; Interactive Projector Edition
+              </p>
+            </div>
+          </div>
+
+          <!-- Mobile Teacher Notes Trigger -->
+          <button
+            onclick="toggleTeacherDrawer(true)"
+            class="xl:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold border border-amber-200 bg-amber-50 text-amber-900 hover:bg-amber-100 transition shrink-0"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            Notes
+          </button>
+        </div>
+
+        <!-- 5-Module Navigation Tabs -->
+        <nav aria-label="Lesson Modules" class="flex items-center gap-1.5 overflow-x-auto pb-1 xl:pb-0">
+          <button onclick="goToModule(1)" id="mod-btn-1" class="mod-btn flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap">
+            <span>1. Apperception</span>
+            <span class="mod-time px-1.5 py-0.5 rounded-md text-[11px] font-extrabold">15m</span>
+          </button>
+          <button onclick="goToModule(2)" id="mod-btn-2" class="mod-btn flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap">
+            <span>2. Core Lesson</span>
+            <span class="mod-time px-1.5 py-0.5 rounded-md text-[11px] font-extrabold">30m</span>
+          </button>
+          <button onclick="goToModule(3)" id="mod-btn-3" class="mod-btn flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap">
+            <span>3. Guided Practice</span>
+            <span class="mod-time px-1.5 py-0.5 rounded-md text-[11px] font-extrabold">15m</span>
+          </button>
+          <button onclick="goToModule(4)" id="mod-btn-4" class="mod-btn flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap">
+            <span>4. Interactive Games</span>
+            <span class="mod-time px-1.5 py-0.5 rounded-md text-[11px] font-extrabold">25m</span>
+          </button>
+          <button onclick="goToModule(5)" id="mod-btn-5" class="mod-btn flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap">
+            <span>5. Mastery Quiz</span>
+            <span class="mod-time px-1.5 py-0.5 rounded-md text-[11px] font-extrabold">15m</span>
+          </button>
+        </nav>
+
+        <!-- Desktop Teacher Notes Trigger -->
+        <button
+          onclick="toggleTeacherDrawer(true)"
+          class="hidden xl:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-bold border border-amber-200 bg-amber-50 text-amber-900 hover:bg-amber-100 transition shrink-0"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          <span>Teacher Notes</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== TEACHER NOTES SLIDE-OVER DRAWER ==================== -->
+  <div id="teacherDrawerOverlay" onclick="toggleTeacherDrawer(false)" class="fixed inset-0 bg-slate-900/40 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+  <aside id="teacherDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col border-l border-slate-200">
+    <div class="p-5 bg-amber-50 border-b border-amber-200 flex items-center justify-between">
+      <div>
+        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-amber-200 text-amber-950">
+          Classroom English &amp; Pacing
+        </span>
+        <h3 id="drawerTitle" class="text-lg font-extrabold text-amber-950 mt-1">Teacher Notes</h3>
+      </div>
+      <button onclick="toggleTeacherDrawer(false)" class="p-2 rounded-xl text-amber-800 hover:bg-amber-200/70 transition" aria-label="Close Teacher Notes">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="p-6 overflow-y-auto flex-1 space-y-6">
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Suggested Script</span>
+        <p id="drawerScript" class="text-sm sm:text-base text-slate-800 italic leading-relaxed"></p>
+      </div>
+      <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-4 space-y-2">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-amber-800">Facilitation Tip</span>
+        <p id="drawerTip" class="text-sm text-amber-950 font-medium leading-relaxed"></p>
+      </div>
+      <div class="border-t border-slate-200 pt-4 space-y-2">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">100-Minute Lesson Pacing</span>
+        <ul class="text-xs sm:text-sm text-slate-600 space-y-1.5 font-medium">
+          <li class="flex justify-between"><span>Module 1: Apperception (4 Stages)</span><span class="font-bold text-slate-800">15 mins</span></li>
+          <li class="flex justify-between"><span>Module 2: Core Lesson Slides (6 Slides)</span><span class="font-bold text-slate-800">30 mins</span></li>
+          <li class="flex justify-between"><span>Module 3: Guided Practice (5 Exercises)</span><span class="font-bold text-slate-800">15 mins</span></li>
+          <li class="flex justify-between"><span>Module 4: Interactive Games (2 Games)</span><span class="font-bold text-slate-800">25 mins</span></li>
+          <li class="flex justify-between"><span>Module 5: Final Mastery Quiz (10 Qs)</span><span class="font-bold text-slate-800">15 mins</span></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== MAIN CONTENT AREA ==================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- ========================================================================= -->
+    <!-- MODULE 1: APPERCEPTION (15 MINS) — PRESERVED INTACT (STAGES 1 TO 4)       -->
+    <!-- ========================================================================= -->
+    <div id="module-1" class="module-section space-y-6">
+      <!-- Apperception Sub-Stepper -->
+      <div class="bg-white border border-slate-200 rounded-2xl p-3 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2 px-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+          <span class="text-sm font-extrabold text-slate-900">Dreams, Plans, &amp; Regrets</span>
+          <span class="text-xs font-semibold text-slate-500 hidden md:inline">&bull; 4-Stage Apperception</span>
+        </div>
+        <nav aria-label="Apperception Stages" class="flex items-center gap-1.5 overflow-x-auto">
+          <button onclick="goToStage(1)" id="step-btn-1" class="step-btn flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition whitespace-nowrap">
+            <span class="step-num w-5 h-5 rounded-full flex items-center justify-center text-xs font-bold">1</span>
+            <span>Warm-Up Vote</span>
+          </button>
+          <button onclick="goToStage(2)" id="step-btn-2" class="step-btn flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition whitespace-nowrap">
+            <span class="step-num w-5 h-5 rounded-full flex items-center justify-center text-xs font-bold">2</span>
+            <span>Pair-Share</span>
+          </button>
+          <button onclick="goToStage(3)" id="step-btn-3" class="step-btn flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition whitespace-nowrap">
+            <span class="step-num w-5 h-5 rounded-full flex items-center justify-center text-xs font-bold">3</span>
+            <span>Spot Difference</span>
+          </button>
+          <button onclick="goToStage(4)" id="step-btn-4" class="step-btn flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold transition whitespace-nowrap">
+            <span class="step-num w-5 h-5 rounded-full flex items-center justify-center text-xs font-bold">4</span>
+            <span>Discovery</span>
+          </button>
+        </nav>
+      </div>
+
+      <!-- STAGE 1: WARM-UP VOTE -->
+      <section id="stage-1" class="stage-section stage-animate space-y-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800">
+              Stage 1 of 4 &bull; Warm-Up Vote
+            </span>
+            <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">
+              Pick Your Helper
+            </h2>
+          </div>
+
+          <!-- Stage 1 Timer Widget -->
+          <div class="bg-white border border-slate-200 rounded-2xl px-4 py-3 shadow-sm flex flex-wrap items-center gap-3">
+            <div class="flex items-center gap-2">
+              <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span id="timer1Display" class="text-2xl font-extrabold tabular-nums text-slate-900 w-16">03:00</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button onclick="toggleTimer1()" id="timer1StartBtn" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition">Start</button>
+              <button onclick="resetTimer1()" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Reset</button>
+              <button onclick="adjustTimer1(-30)" class="px-2 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">-30s</button>
+              <button onclick="adjustTimer1(30)" class="px-2 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">+30s</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prompt 1 Banner -->
+        <div class="bg-gradient-to-r from-indigo-600 to-indigo-700 rounded-3xl p-6 sm:p-8 text-white shadow-md">
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-widest text-indigo-200 mb-2">Prompt 1 &bull; Click a card to vote</p>
+          <p class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-snug">
+            &ldquo;If I could have a free service for the rest of my life from a chauffeur, cook, housekeeper, or gardener, I would ...&rdquo;
+          </p>
+        </div>
+
+        <!-- 4 Interactive Vote Cards with Real Photographs -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <!-- Chauffeur -->
+          <button onclick="castVote('chauffeur')" id="card-chauffeur" class="group text-left bg-white border-2 border-slate-200 hover:border-indigo-400 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
+            <div class="relative h-44 w-full overflow-hidden bg-slate-200">
+              <img
+                src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/4f46e5/ffffff?text=Chauffeur';"
+                alt="Luxury car and professional chauffeur service"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-slate-900/20 to-transparent"></div>
+              <span id="count-chauffeur" class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-white/95 text-indigo-700 shadow-sm backdrop-blur-sm">0 votes</span>
+              <h3 class="absolute bottom-3 left-4 text-xl font-extrabold text-white drop-shadow">Chauffeur</h3>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+              <p class="text-sm text-slate-600">Never drive or sit in traffic again</p>
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-bold text-slate-600">
+                  <span>Share</span>
+                  <span id="pct-chauffeur">0%</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                  <div id="bar-chauffeur" class="h-full bg-indigo-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </button>
+
+          <!-- Cook -->
+          <button onclick="castVote('cook')" id="card-cook" class="group text-left bg-white border-2 border-slate-200 hover:border-teal-400 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
+            <div class="relative h-44 w-full overflow-hidden bg-slate-200">
+              <img
+                src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/0d9488/ffffff?text=Personal+Cook';"
+                alt="Chef cooking a gourmet meal"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-slate-900/20 to-transparent"></div>
+              <span id="count-cook" class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-white/95 text-teal-700 shadow-sm backdrop-blur-sm">0 votes</span>
+              <h3 class="absolute bottom-3 left-4 text-xl font-extrabold text-white drop-shadow">Cook</h3>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+              <p class="text-sm text-slate-600">Fresh, delicious meals every day</p>
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-bold text-slate-600">
+                  <span>Share</span>
+                  <span id="pct-cook">0%</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                  <div id="bar-cook" class="h-full bg-teal-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </button>
+
+          <!-- Housekeeper -->
+          <button onclick="castVote('housekeeper')" id="card-housekeeper" class="group text-left bg-white border-2 border-slate-200 hover:border-amber-400 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
+            <div class="relative h-44 w-full overflow-hidden bg-slate-200">
+              <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/d97706/ffffff?text=Housekeeper';"
+                alt="Spotless modern living room and housekeeping"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-slate-900/20 to-transparent"></div>
+              <span id="count-housekeeper" class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-white/95 text-amber-700 shadow-sm backdrop-blur-sm">0 votes</span>
+              <h3 class="absolute bottom-3 left-4 text-xl font-extrabold text-white drop-shadow">Housekeeper</h3>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+              <p class="text-sm text-slate-600">Spotless room &amp; zero laundry</p>
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-bold text-slate-600">
+                  <span>Share</span>
+                  <span id="pct-housekeeper">0%</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                  <div id="bar-housekeeper" class="h-full bg-amber-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </button>
+
+          <!-- Gardener -->
+          <button onclick="castVote('gardener')" id="card-gardener" class="group text-left bg-white border-2 border-slate-200 hover:border-emerald-400 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
+            <div class="relative h-44 w-full overflow-hidden bg-slate-200">
+              <img
+                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/059669/ffffff?text=Gardener';"
+                alt="Lush green garden and plants"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-slate-900/20 to-transparent"></div>
+              <span id="count-gardener" class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold bg-white/95 text-emerald-700 shadow-sm backdrop-blur-sm">0 votes</span>
+              <h3 class="absolute bottom-3 left-4 text-xl font-extrabold text-white drop-shadow">Gardener</h3>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+              <p class="text-sm text-slate-600">A peaceful, thriving green space</p>
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-bold text-slate-600">
+                  <span>Share</span>
+                  <span id="pct-gardener">0%</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                  <div id="bar-gardener" class="h-full bg-emerald-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Controls & Random Follow-Up Question -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div class="flex-1">
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Class Discussion Prompt</span>
+            <p id="followUpText" class="text-lg sm:text-xl font-bold text-slate-800 mt-1">
+              Click &ldquo;Random Follow-Up Question&rdquo; to spark a quick spoken response!
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+            <span id="totalVotesLabel" class="text-sm font-semibold text-slate-500 mr-1">Total: 0</span>
+            <button onclick="showRandomFollowUp()" class="px-4 py-2.5 rounded-xl text-sm font-bold bg-indigo-50 text-indigo-700 hover:bg-indigo-100 border border-indigo-200 transition">
+              🎲 Random Follow-Up Question
+            </button>
+            <button onclick="resetVotes()" class="px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">
+              Reset Votes
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE 2: RAPID PAIR-SHARE (3 SUB-SLIDES) -->
+      <section id="stage-2" class="stage-section hidden stage-animate space-y-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-teal-100 text-teal-800">
+              Stage 2 of 4 &bull; Rapid Pair-Share
+            </span>
+            <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">
+              The Escape Plan
+            </h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 bg-white border border-slate-200 p-1.5 rounded-2xl shadow-sm">
+            <button onclick="goToS2Slide(1)" id="s2-tab-1" class="s2-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition">
+              1. The Prompt
+            </button>
+            <button onclick="goToS2Slide(2)" id="s2-tab-2" class="s2-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition">
+              2. 60s Pair Sprint
+            </button>
+            <button onclick="goToS2Slide(3)" id="s2-tab-3" class="s2-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition">
+              3. Response Board
+            </button>
+            <div class="hidden sm:flex items-center gap-1 pl-2 ml-1 border-l border-slate-200">
+              <button onclick="prevS2Slide()" id="s2PrevBtn" class="p-2 rounded-lg text-slate-600 hover:bg-slate-100 disabled:opacity-30 transition" aria-label="Previous Sub-Slide">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+              </button>
+              <button onclick="nextS2Slide()" id="s2NextBtn" class="p-2 rounded-lg text-slate-600 hover:bg-slate-100 disabled:opacity-30 transition" aria-label="Next Sub-Slide">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB-SLIDE 1: THE PROMPT -->
+        <div id="s2-slide-1" class="s2-slide stage-animate bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-7 p-8 sm:p-10 lg:p-12 flex flex-col justify-between gap-8">
+              <div class="space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-teal-50 text-teal-800 border border-teal-200">
+                    Prompt 2 &bull; Imaginary Scenario
+                  </span>
+                  <button
+                    onclick="toggleS2Verbs()"
+                    id="s2VerbToggleBtn"
+                    class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs font-bold border border-teal-200 bg-white text-teal-700 hover:bg-teal-50 transition"
+                  >
+                    <span id="s2VerbToggleText">Highlight Type 2 Verbs: OFF</span>
+                  </button>
+                </div>
+
+                <p id="s2PromptText" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight">
+                  &ldquo;If I <span class="verb-token verb-s2">had to</span> leave my country and build a new life, I <span class="verb-token verb-s2">would</span> ...&rdquo;
+                </p>
+
+                <p class="text-base sm:text-lg text-slate-600 font-medium">
+                  Read the prompt silently for 10 seconds and picture your destination before turning to your partner.
+                </p>
+              </div>
+
+              <div class="flex items-center justify-between pt-6 border-t border-slate-100">
+                <span class="text-xs sm:text-sm font-semibold text-slate-400">Slide 1 of 3</span>
+                <button onclick="goToS2Slide(2)" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-bold bg-teal-600 text-white hover:bg-teal-700 transition shadow-sm">
+                  Start 60s Pair Sprint &rarr;
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 bg-slate-100 min-h-[260px] lg:min-h-full relative">
+              <img
+                src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x700/0f766e/ffffff?text=New+Horizons';"
+                alt="Airplane wing overlooking clouds and new horizons"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB-SLIDE 2: 60-SECOND PAIR SPRINT -->
+        <div id="s2-slide-2" class="s2-slide hidden stage-animate grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <div class="lg:col-span-7 flex flex-col justify-between gap-5">
+            <div class="bg-white border-2 border-teal-200 rounded-3xl p-7 sm:p-8 shadow-sm flex items-start gap-5">
+              <div class="w-14 h-14 rounded-2xl bg-teal-600 text-white flex items-center justify-center font-extrabold text-2xl shrink-0 shadow-sm">1</div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Question 1</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">WHERE would you go?</h3>
+                <p class="text-base sm:text-lg text-slate-600 mt-2">Name the country or city and tell your partner why it appeals to you.</p>
+              </div>
+            </div>
+
+            <div class="bg-white border-2 border-indigo-200 rounded-3xl p-7 sm:p-8 shadow-sm flex items-start gap-5">
+              <div class="w-14 h-14 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-extrabold text-2xl shrink-0 shadow-sm">2</div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-700">Question 2</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">WHAT is the first thing you would do?</h3>
+                <p class="text-base sm:text-lg text-slate-600 mt-2">Find a job, learn the language, rent an apartment, or try the local food?</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-slate-900 text-white rounded-3xl p-8 shadow-md flex flex-col justify-between gap-6">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-teal-500/20 text-teal-300 border border-teal-400/30">
+                60-Second Pair Sprint
+              </span>
+              <span class="text-xs font-semibold text-slate-400">Slide 2 of 3</span>
+            </div>
+
+            <div class="text-center space-y-5 my-auto py-4">
+              <div id="timer2Display" class="text-6xl sm:text-7xl font-extrabold tabular-nums tracking-tight text-white">01:00</div>
+              <div class="w-full h-4 bg-slate-800 rounded-full overflow-hidden">
+                <div id="timer2Bar" class="h-full bg-teal-500 rounded-full transition-all duration-500" style="width: 100%"></div>
+              </div>
+              <div class="flex items-center justify-center gap-3 pt-2">
+                <button onclick="toggleTimer2()" id="timer2StartBtn" class="px-7 py-3.5 rounded-2xl text-base font-extrabold bg-teal-500 text-slate-950 hover:bg-teal-400 transition shadow-sm">Start Timer</button>
+                <button onclick="resetTimer2()" class="px-5 py-3.5 rounded-2xl text-base font-bold bg-slate-800 text-slate-200 hover:bg-slate-700 transition">Reset</button>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-4 border-t border-slate-800">
+              <button onclick="goToS2Slide(1)" class="text-sm font-semibold text-slate-400 hover:text-white transition">&larr; Back to Prompt</button>
+              <button onclick="goToS2Slide(3)" class="text-sm font-bold text-teal-300 hover:text-teal-200 transition">Open Response Board &rarr;</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB-SLIDE 3: LIVE CLASS RESPONSE BOARD -->
+        <div id="s2-slide-3" class="s2-slide hidden stage-animate bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Slide 3 of 3 &bull; Whole-Class Sharing</span>
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-0.5">📌 Live Class Response Board</h3>
+              <p class="text-sm sm:text-base text-slate-500 mt-1">Pin student completions in large print so the whole lecture hall can read them clearly.</p>
+            </div>
+            <div class="flex items-center gap-2 self-start sm:self-auto">
+              <button onclick="goToS2Slide(2)" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">&larr; Back to Timer</button>
+              <button onclick="clearBoard()" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-rose-50 hover:text-rose-600 transition">Clear Board</button>
+            </div>
+          </div>
+
+          <form onsubmit="pinResponse(event)" class="flex flex-col md:flex-row gap-3 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+            <input type="text" id="studentNameInput" placeholder="Student name (optional)" class="md:w-52 px-4 py-3.5 rounded-xl border border-slate-300 bg-white text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500" />
+            <div class="flex-1 flex items-center rounded-xl border border-slate-300 focus-within:ring-2 focus-within:ring-teal-500 focus-within:border-teal-500 bg-white overflow-hidden">
+              <span class="pl-4 pr-2 text-sm sm:text-base font-extrabold text-teal-700 whitespace-nowrap select-none">I would...</span>
+              <input type="text" id="studentResponseInput" required placeholder="move to Japan and open a small coffee shop." class="w-full py-3.5 pr-4 text-sm sm:text-base focus:outline-none" />
+            </div>
+            <button type="submit" class="px-6 py-3.5 rounded-xl text-sm sm:text-base font-bold bg-teal-600 text-white hover:bg-teal-700 transition shadow-sm whitespace-nowrap">Pin to Board</button>
+          </form>
+
+          <div id="responseBoardGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-1"></div>
+        </div>
+      </section>
+
+      <!-- STAGE 3: SPOT THE DIFFERENCE -->
+      <section id="stage-3" class="stage-section hidden stage-animate space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-100 text-rose-800">
+              Stage 3 of 4 &bull; Spot the Difference
+            </span>
+            <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">
+              The English Grammar Exam
+            </h2>
+          </div>
+
+          <button
+            onclick="toggleVerbHighlight()"
+            id="highlightVerbsBtn"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold border-2 border-indigo-200 bg-white text-indigo-700 hover:bg-indigo-50 transition shadow-sm self-start sm:self-auto"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/></svg>
+            <span id="highlightVerbsText">Highlight Verbs: OFF</span>
+          </button>
+        </div>
+
+        <div id="sentenceCompareContainer" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Card A: Hopeful / Teal -->
+          <div class="bg-white border-2 border-teal-200 rounded-3xl overflow-hidden shadow-sm flex flex-col justify-between">
+            <div class="relative h-52 w-full overflow-hidden bg-teal-900">
+              <img
+                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x450/0d9488/ffffff?text=Confident+University+Students';"
+                alt="Happy and confident university students smiling together"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-teal-950/80 via-teal-950/20 to-transparent"></div>
+              <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+                <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-teal-500 text-white shadow-sm">Sentence A &bull; Hopeful</span>
+                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-white/90 text-teal-800 backdrop-blur-sm">Future Possibility</span>
+              </div>
+            </div>
+
+            <div class="p-6 flex-1 flex flex-col justify-between gap-5">
+              <p class="text-2xl sm:text-3xl font-bold text-slate-900 leading-snug">
+                &ldquo;If I <span class="verb-token verb-teal">pass</span> my English Grammar exam, I <span class="verb-token verb-teal">will</span> ...&rdquo;
+              </p>
+
+              <div class="space-y-3 pt-4 border-t border-teal-100">
+                <form onsubmit="addExamCompletion(event, 'A')" class="flex gap-2">
+                  <input type="text" id="examInputA" required placeholder="Type a student completion (e.g., celebrate with friends)..." class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500" />
+                  <button type="submit" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-teal-600 text-white hover:bg-teal-700 transition">Add</button>
+                </form>
+                <ul id="examListA" class="space-y-2"></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card B: Regretful / Rose -->
+          <div class="bg-white border-2 border-rose-200 rounded-3xl overflow-hidden shadow-sm flex flex-col justify-between">
+            <div class="relative h-52 w-full overflow-hidden bg-rose-950">
+              <img
+                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x450/be123c/ffffff?text=Exam+Papers+%26+Regret';"
+                alt="Student studying and reflecting over exam papers at a desk"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-rose-950/80 via-rose-950/20 to-transparent"></div>
+              <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+                <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-rose-600 text-white shadow-sm">Sentence B &bull; Regretful</span>
+                <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-white/90 text-rose-800 backdrop-blur-sm">Past Regret</span>
+              </div>
+            </div>
+
+            <div class="p-6 flex-1 flex flex-col justify-between gap-5">
+              <p class="text-2xl sm:text-3xl font-bold text-slate-900 leading-snug">
+                &ldquo;If I <span class="verb-token verb-rose">had passed</span> my English Grammar exam, I <span class="verb-token verb-rose">would have</span> ...&rdquo;
+              </p>
+
+              <div class="space-y-3 pt-4 border-t border-rose-100">
+                <form onsubmit="addExamCompletion(event, 'B')" class="flex gap-2">
+                  <input type="text" id="examInputB" required placeholder="Type a student completion (e.g., enjoyed my holiday)..." class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-rose-500" />
+                  <button type="submit" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-rose-600 text-white hover:bg-rose-700 transition">Add</button>
+                </form>
+                <ul id="examListB" class="space-y-2"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 Interactive Flip/Reveal Analytical Question Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <button onclick="toggleAnalyticalCard(1)" id="qCard1" class="text-left bg-slate-900 text-white rounded-2xl p-6 shadow-md hover:bg-slate-800 transition group">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-teal-300">Analytical Question 1</span>
+              <span id="qBadge1" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white/10 text-slate-200 group-hover:bg-teal-500/30 transition">Click to Reveal</span>
+            </div>
+            <p class="text-lg sm:text-xl font-bold">In Sentence A, has the exam happened yet?</p>
+            <div id="qAnswer1" class="hidden mt-4 pt-4 border-t border-white/15 text-teal-200 text-base sm:text-lg font-medium">
+              &rarr; No! The exam is in the future, and passing is still a real possibility.
+            </div>
+          </button>
+
+          <button onclick="toggleAnalyticalCard(2)" id="qCard2" class="text-left bg-slate-900 text-white rounded-2xl p-6 shadow-md hover:bg-slate-800 transition group">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-rose-300">Analytical Question 2</span>
+              <span id="qBadge2" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white/10 text-slate-200 group-hover:bg-rose-500/30 transition">Click to Reveal</span>
+            </div>
+            <p class="text-lg sm:text-xl font-bold">In Sentence B, what actually happened to the exam?</p>
+            <div id="qAnswer2" class="hidden mt-4 pt-4 border-t border-white/15 text-rose-200 text-base sm:text-lg font-medium">
+              &rarr; It already happened in the past&mdash;and the speaker did NOT pass. It&rsquo;s a past regret.
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- STAGE 4: GRAMMAR DISCOVERY -->
+      <section id="stage-4" class="stage-section hidden stage-animate space-y-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800">
+              Stage 4 of 4 &bull; Grammar Discovery
+            </span>
+            <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">
+              Bridging to the Rules
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button onclick="setAllDiscoveryCells(true)" class="px-4 py-2 rounded-xl text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition shadow-sm">Reveal All</button>
+            <button onclick="setAllDiscoveryCells(false)" class="px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Hide All</button>
+          </div>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-slate-900 text-white text-xs sm:text-sm uppercase tracking-wider">
+                  <th class="py-4 px-5 font-bold">Prompt Context</th>
+                  <th class="py-4 px-5 font-bold">Reality &amp; Time</th>
+                  <th class="py-4 px-5 font-bold">Key Verb Pattern</th>
+                  <th class="py-4 px-5 font-bold">Conditional Type</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-sm sm:text-base">
+                <tr class="hover:bg-slate-50/80 transition">
+                  <td class="py-5 px-5">
+                    <div class="font-bold text-slate-900">Passing the exam</div>
+                    <div class="text-slate-500 text-xs sm:text-sm italic mt-0.5">&ldquo;If I pass..., I will...&rdquo;</div>
+                  </td>
+                  <td class="py-5 px-5">
+                    <button onclick="revealCell(this)" class="discovery-cell w-full text-left" data-revealed="false">
+                      <span class="cell-hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition">👁 Click to Reveal</span>
+                      <span class="cell-shown hidden font-bold text-teal-700 bg-teal-50 px-3 py-1.5 rounded-lg inline-block">Possible / Future</span>
+                    </button>
+                  </td>
+                  <td class="py-5 px-5">
+                    <button onclick="revealCell(this)" class="discovery-cell w-full text-left" data-revealed="false">
+                      <span class="cell-hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition">👁 Click to Reveal</span>
+                      <span class="cell-shown hidden font-mono text-sm font-bold text-slate-800 bg-slate-100 px-3 py-1.5 rounded-lg inline-block">Present Simple &rarr; will + V1</span>
+                    </button>
+                  </td>
+                  <td class="py-5 px-5">
+                    <button onclick="revealCell(this)" class="discovery-cell w-full text-left" data-revealed="false">
+                      <span class="cell-hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition">👁 Click to Reveal</span>
+                      <span class="cell-shown hidden font-extrabold text-white bg-teal-600 px-3.5 py-1.5 rounded-full text-sm inline-block">Type 1</span>
+                    </button>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-slate-50/80 transition">
+                  <td class="py-5 px-5">
+                    <div class="font-bold text-slate-900">Free service &amp; New life</div>
+                    <div class="text-slate-500 text-xs sm:text-sm italic mt-0.5">&ldquo;If I could / had to..., I would...&rdquo;</div>
+                  </td>
+                  <td class="py-5 px-5">
+                    <button onclick="revealCell(this)" class="discovery-cell w-full text-left" data-revealed="false">
+                      <span class="cell-hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition">👁 Click to Reveal</span>
+                      <span class="cell-shown hidden font-bold text-indigo-700 bg-indigo-50 px-3 py-1.5 rounded-lg inline-block">Imaginary / Present</span>
+                    </button>
+                  </td>
+                  <td class="py-5 px-5">
+                    <button onclick="revealCell(this)" class="discovery-cell w-full text-left" data-revealed="false">
+                      <span class="cell-hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition">👁 Click to Reveal</span>
+                      <span class="cell-shown hidden font-mono text-sm font-bold text-slate-800 bg-slate-100 px-3 py-1.5 rounded-lg inline-block">Past Simple &rarr; would + V1</span>
+                    </button>
+                  </td>
+                  <td class="py-5 px-5">
+                    <button onclick="revealCell(this)" class="discovery-cell w-full text-left" data-revealed="false">
+                      <span class="cell-hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition">👁 Click to Reveal</span>
+                      <span class="cell-shown hidden font-extrabold text-white bg-indigo-600 px-3.5 py-1.5 rounded-full text-sm inline-block">Type 2</span>
+                    </button>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-slate-50/80 transition">
+                  <td class="py-5 px-5">
+                    <div class="font-bold text-slate-900">Failing the exam</div>
+                    <div class="text-slate-500 text-xs sm:text-sm italic mt-0.5">&ldquo;If I had passed..., I would have...&rdquo;</div>
+                  </td>
+                  <td class="py-5 px-5">
+                    <button onclick="revealCell(this)" class="discovery-cell w-full text-left" data-revealed="false">
+                      <span class="cell-hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition">👁 Click to Reveal</span>
+                      <span class="cell-shown hidden font-bold text-rose-700 bg-rose-50 px-3 py-1.5 rounded-lg inline-block">Impossible / Past Regret</span>
+                    </button>
+                  </td>
+                  <td class="py-5 px-5">
+                    <button onclick="revealCell(this)" class="discovery-cell w-full text-left" data-revealed="false">
+                      <span class="cell-hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition">👁 Click to Reveal</span>
+                      <span class="cell-shown hidden font-mono text-sm font-bold text-slate-800 bg-slate-100 px-3 py-1.5 rounded-lg inline-block">Past Perfect (had + V3) &rarr; would have + V3</span>
+                    </button>
+                  </td>
+                  <td class="py-5 px-5">
+                    <button onclick="revealCell(this)" class="discovery-cell w-full text-left" data-revealed="false">
+                      <span class="cell-hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 transition">👁 Click to Reveal</span>
+                      <span class="cell-shown hidden font-extrabold text-white bg-rose-600 px-3.5 py-1.5 rounded-full text-sm inline-block">Type 3</span>
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Quick Check Mini-Quiz -->
+        <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm space-y-5">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Quick Check Mini-Quiz</span>
+              <h3 class="text-xl font-extrabold text-slate-900">Identify the Conditional Type</h3>
+            </div>
+            <button onclick="resetQuiz()" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Reset Quiz</button>
+          </div>
+          <div id="quizContainer" class="grid grid-cols-1 lg:grid-cols-3 gap-4"></div>
+        </div>
+      </section>
+
+      <!-- Module 1 Internal Stage Footer -->
+      <div class="flex items-center justify-between pt-2 border-t border-slate-200">
+        <button onclick="prevStage()" id="prevStageBtn" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed transition">
+          &larr; Previous Stage
+        </button>
+        <span id="footerStageLabel" class="text-xs sm:text-sm font-semibold text-slate-500">Apperception Stage 1 of 4</span>
+        <button onclick="nextStage()" id="nextStageBtn" class="inline-flex items-center gap-2 px-5 py-2 rounded-xl text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition shadow-sm">
+          Next Stage &rarr;
+        </button>
+      </div>
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- MODULE 2: CORE LESSON SLIDES (30 MINS) — 6 PROJECTOR-READABLE SLIDES      -->
+    <!-- ========================================================================= -->
+    <div id="module-2" class="module-section hidden stage-animate space-y-6">
+      <!-- Slide Deck Top Bar -->
+      <div class="bg-white border border-slate-200 rounded-2xl p-3 sm:p-4 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-indigo-100 text-indigo-800">Module 2 &bull; Core Lesson</span>
+          <span id="coreSlideCounter" class="text-sm font-bold text-slate-600">Slide 1 of 6</span>
+        </div>
+
+        <!-- Slide Dots -->
+        <div class="flex items-center gap-2 flex-wrap">
+          <button onclick="goToCoreSlide(1)" id="core-dot-1" class="core-dot px-3 py-1.5 rounded-lg text-xs font-bold transition">1. Hook</button>
+          <button onclick="goToCoreSlide(2)" id="core-dot-2" class="core-dot px-3 py-1.5 rounded-lg text-xs font-bold transition">2. Zero</button>
+          <button onclick="goToCoreSlide(3)" id="core-dot-3" class="core-dot px-3 py-1.5 rounded-lg text-xs font-bold transition">3. First</button>
+          <button onclick="goToCoreSlide(4)" id="core-dot-4" class="core-dot px-3 py-1.5 rounded-lg text-xs font-bold transition">4. Second</button>
+          <button onclick="goToCoreSlide(5)" id="core-dot-5" class="core-dot px-3 py-1.5 rounded-lg text-xs font-bold transition">5. Third</button>
+          <button onclick="goToCoreSlide(6)" id="core-dot-6" class="core-dot px-3 py-1.5 rounded-lg text-xs font-bold transition">6. Unless</button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button onclick="prevCoreSlide()" id="corePrevBtn" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-200 bg-white text-slate-700 hover:bg-slate-100 disabled:opacity-40 transition">&larr; Prev</button>
+          <button onclick="nextCoreSlide()" id="coreNextBtn" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 disabled:opacity-40 transition">Next &rarr;</button>
+        </div>
+      </div>
+
+      <!-- SLIDE 1: THE DOMINO EFFECT (LESSON HOOK) -->
+      <div id="core-slide-1" class="core-slide stage-animate bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-5 relative min-h-[260px] bg-slate-900">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x700/312e81/ffffff?text=The+Homework+Excuse';"
+              alt="University student relaxing on a couch with notebook"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 text-white">
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-amber-500 text-slate-950">Lesson Hook</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">The Domino Effect</h2>
+              <p class="text-sm text-slate-200 mt-1">Why one student refused to do their homework...</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Interactive Excuse Chain</span>
+              <div class="flex items-center gap-2">
+                <button onclick="revealNextDomino()" id="dominoNextBtn" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition shadow-sm">
+                  Click to Reveal Next Excuse
+                </button>
+                <button onclick="revealAllDomino()" class="px-3 py-2 rounded-xl text-xs font-bold bg-indigo-50 text-indigo-700 hover:bg-indigo-100 transition">Reveal All</button>
+                <button onclick="resetDomino()" class="px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Reset</button>
+              </div>
+            </div>
+
+            <div id="dominoList" class="space-y-3 min-h-[290px]">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2: ZERO CONDITIONAL -->
+      <div id="core-slide-2" class="core-slide hidden stage-animate bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-7 p-8 sm:p-10 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-amber-100 text-amber-900">Zero Conditional &bull; Facts &amp; Rules</span>
+              <button onclick="toggleZeroVerbs()" id="zeroVerbBtn" class="px-3.5 py-1.5 rounded-xl text-xs font-bold border border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100 transition">
+                Highlight Verbs: OFF
+              </button>
+            </div>
+
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">General Truths &amp; Always-True Rules</h2>
+
+            <div class="inline-flex flex-wrap items-center gap-2 px-5 py-3 rounded-2xl bg-slate-900 text-white font-mono text-base sm:text-lg font-bold shadow-sm">
+              <span class="text-amber-400">If</span> + Present Simple, <span class="text-amber-300">Present Simple</span>
+            </div>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed font-medium">
+              We use the <strong class="text-slate-900">Zero Conditional</strong> to describe rules and situations where one event <em>always</em> follows the other.
+            </p>
+
+            <div id="zeroExamplesBox" class="space-y-4 pt-2">
+              <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200">
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Scientific Fact</span>
+                <p class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">
+                  &ldquo;If you <span class="verb-token verb-zero">heat</span> water, it <span class="verb-token verb-zero">boils</span>.&rdquo;
+                </p>
+              </div>
+              <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">University Rule</span>
+                <p class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">
+                  &ldquo;If you <span class="verb-token verb-zero">want</span> to study in the USA, you <span class="verb-token verb-zero">have to pass</span> an exam in English.&rdquo;
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative min-h-[260px] bg-slate-200">
+            <img
+              src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x700/d97706/ffffff?text=Science+%26+Facts';"
+              alt="Science laboratory glassware representing universal facts"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 3: FIRST CONDITIONAL -->
+      <div id="core-slide-3" class="core-slide hidden stage-animate bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-7 p-8 sm:p-10 space-y-6">
+            <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-teal-100 text-teal-900">First Conditional &bull; Real Future</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Possible Future Events</h2>
+
+            <div class="inline-flex flex-wrap items-center gap-2 px-5 py-3 rounded-2xl bg-slate-900 text-white font-mono text-base sm:text-lg font-bold shadow-sm">
+              <span class="text-teal-400">If</span> + Present Simple, <span class="text-teal-300">will + infinitive</span>
+            </div>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed font-medium">
+              We use the <strong class="text-slate-900">First Conditional</strong> to talk about possible future events that depend on other future events.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-5 rounded-2xl bg-teal-50/70 border border-teal-200">
+                <p class="text-lg sm:text-xl font-bold text-slate-900">
+                  &ldquo;If you <span class="text-teal-700 underline decoration-2">go</span> to the Zoo, you <span class="text-teal-700 underline decoration-2">will see</span> the lions.&rdquo;
+                </p>
+              </div>
+              <div class="p-5 rounded-2xl bg-teal-50/70 border border-teal-200">
+                <p class="text-lg sm:text-xl font-bold text-slate-900">
+                  &ldquo;If I <span class="text-teal-700 underline decoration-2">pass</span> my exams, my parents <span class="text-teal-700 underline decoration-2">will buy</span> me a scooter.&rdquo;
+                </p>
+              </div>
+            </div>
+
+            <!-- Interactive Other Possible Patterns -->
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-600">Other Possible Patterns</span>
+                <div class="flex gap-2">
+                  <button onclick="showFirstPattern('can')" id="fp-btn-can" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-teal-600 text-white transition">Using &lsquo;can&rsquo;</button>
+                  <button onclick="showFirstPattern('imp')" id="fp-btn-imp" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 transition">Using Imperative</button>
+                </div>
+              </div>
+              <div id="fp-content-can" class="text-lg sm:text-xl font-bold text-slate-900 pt-1">
+                &ldquo;If we save enough money, we <span class="px-2 py-0.5 rounded bg-teal-100 text-teal-800">can go</span> on holiday.&rdquo;
+              </div>
+              <div id="fp-content-imp" class="hidden text-lg sm:text-xl font-bold text-slate-900 pt-1">
+                &ldquo;If you see him, <span class="px-2 py-0.5 rounded bg-teal-100 text-teal-800">tell him</span> to give me a ring.&rdquo;
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative min-h-[260px] bg-slate-200">
+            <img
+              src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x700/0d9488/ffffff?text=Lions+at+the+Zoo';"
+              alt="Majestic lion at a safari zoo"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 4: SECOND CONDITIONAL -->
+      <div id="core-slide-4" class="core-slide hidden stage-animate bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-7 p-8 sm:p-10 space-y-6">
+            <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-indigo-100 text-indigo-900">Second Conditional &bull; Imaginary &amp; Unlikely</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Dreams &amp; Impossible Present</h2>
+
+            <div class="inline-flex flex-wrap items-center gap-2 px-5 py-3 rounded-2xl bg-slate-900 text-white font-mono text-base sm:text-lg font-bold shadow-sm">
+              <span class="text-indigo-400">If</span> + Past Simple, <span class="text-indigo-300">would / could / might + infinitive</span>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-indigo-50 border border-indigo-200">
+              <span class="text-xs font-bold uppercase tracking-wider text-indigo-700">Core Example</span>
+              <p class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">
+                &ldquo;If I <span class="text-indigo-700 underline decoration-2">had</span> enough money, I <span class="text-indigo-700 underline decoration-2">would buy</span> a new car.&rdquo;
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-5 rounded-2xl bg-white border-2 border-slate-200 space-y-2">
+                <span class="inline-block px-2.5 py-0.5 rounded-md text-xs font-extrabold bg-indigo-100 text-indigo-800">1. Unlikely Future</span>
+                <p class="text-sm text-slate-600 font-medium">Imagined, impossible, or unlikely events in the future:</p>
+                <p class="text-base sm:text-lg font-bold text-slate-900">&ldquo;If I had enough money, I would love to do something like that.&rdquo;</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-white border-2 border-indigo-200 space-y-2">
+                <span class="inline-block px-2.5 py-0.5 rounded-md text-xs font-extrabold bg-indigo-600 text-white">2. Impossible Present</span>
+                <p class="text-sm text-slate-600 font-medium">Unreal present situations (note the subjunctive <code class="px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-900 font-bold">were</code>):</p>
+                <p class="text-base sm:text-lg font-bold text-slate-900">&ldquo;If I <span class="px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-800">were</span> you, I would study more.&rdquo;</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative min-h-[260px] bg-slate-200">
+            <img
+              src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x700/4f46e5/ffffff?text=Dream+Car+Lifestyle';"
+              alt="Sleek luxury sports car representing dream lifestyle"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 5: THIRD CONDITIONAL -->
+      <div id="core-slide-5" class="core-slide hidden stage-animate bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-7 p-8 sm:p-10 space-y-6">
+            <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-rose-100 text-rose-900">Third Conditional &bull; Unreal Past</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Past Regrets &amp; Missed Chances</h2>
+
+            <div class="inline-flex flex-wrap items-center gap-2 px-5 py-3 rounded-2xl bg-slate-900 text-white font-mono text-sm sm:text-base font-bold shadow-sm">
+              <span class="text-rose-400">If</span> + Past Perfect (had + V3), <span class="text-rose-300">would / could / might + have + V3</span>
+            </div>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed font-medium">
+              We use the <strong class="text-slate-900">Third Conditional</strong> to talk about unreal situations in the past and to imagine things that <em>did not happen</em>.
+            </p>
+
+            <div class="space-y-4">
+              <div class="p-5 rounded-2xl bg-rose-50/70 border border-rose-200">
+                <span class="text-xs font-bold uppercase tracking-wider text-rose-700">Academic Regret</span>
+                <p class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">
+                  &ldquo;If I <span class="text-rose-700 underline decoration-2">had studied</span> more, I <span class="text-rose-700 underline decoration-2">would have passed</span> the exam.&rdquo;
+                </p>
+              </div>
+              <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Missed Holiday</span>
+                <p class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">
+                  &ldquo;If I <span class="text-rose-700 underline decoration-2">hadn&rsquo;t broken</span> my leg, I <span class="text-rose-700 underline decoration-2">would have gone</span> skiing.&rdquo;
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative min-h-[260px] bg-slate-200">
+            <img
+              src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x700/be123c/ffffff?text=Mountain+Skiing';"
+              alt="Skier gliding down snowy mountains"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 6: UNLESS = IF NOT (INTERACTIVE WORKSHOP) -->
+      <div id="core-slide-6" class="core-slide hidden stage-animate bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-7 p-8 sm:p-10 space-y-6">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-purple-100 text-purple-900">Special Structure &bull; Interactive Workshop</span>
+              <span class="px-3 py-1 rounded-xl bg-slate-900 text-white font-mono text-sm font-extrabold">Unless = If ... not</span>
+            </div>
+
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Transforming &ldquo;Unless&rdquo;</h2>
+
+            <!-- Click-to-Flip Transformation Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <button onclick="flipUnlessCard(1)" id="unless-card-1" class="text-left p-5 rounded-2xl bg-purple-50 border-2 border-purple-200 hover:border-purple-400 transition space-y-2">
+                <div class="flex items-center justify-between">
+                  <span id="unless-tag-1" class="text-xs font-extrabold uppercase tracking-wider text-purple-700">Using UNLESS</span>
+                  <span class="text-xs font-semibold text-purple-500">Click to Flip ↻</span>
+                </div>
+                <p id="unless-text-1" class="text-lg font-bold text-slate-900">
+                  &ldquo;You don&rsquo;t get fit <span class="px-1.5 py-0.5 rounded bg-purple-200 text-purple-950">unless</span> you exercise regularly.&rdquo;
+                </p>
+              </button>
+
+              <button onclick="flipUnlessCard(2)" id="unless-card-2" class="text-left p-5 rounded-2xl bg-purple-50 border-2 border-purple-200 hover:border-purple-400 transition space-y-2">
+                <div class="flex items-center justify-between">
+                  <span id="unless-tag-2" class="text-xs font-extrabold uppercase tracking-wider text-purple-700">Using UNLESS</span>
+                  <span class="text-xs font-semibold text-purple-500">Click to Flip ↻</span>
+                </div>
+                <p id="unless-text-2" class="text-lg font-bold text-slate-900">
+                  &ldquo;I won&rsquo;t go there <span class="px-1.5 py-0.5 rounded bg-purple-200 text-purple-950">unless</span> we take a taxi.&rdquo;
+                </p>
+              </button>
+            </div>
+
+            <!-- Write 5 More Examples Interactive Class Board -->
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h3 class="text-base sm:text-lg font-extrabold text-slate-900">✍️ Write 5 More Examples!</h3>
+                  <p class="text-xs sm:text-sm text-slate-500">Type class sentences using the word <strong>unless</strong>.</p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span id="unlessCounter" class="px-3 py-1 rounded-full text-xs font-extrabold bg-purple-100 text-purple-800">0 / 5</span>
+                  <button onclick="clearUnlessBoard()" class="text-xs font-semibold text-slate-500 hover:text-rose-600 transition">Clear</button>
+                </div>
+              </div>
+
+              <form onsubmit="addUnlessSentence(event)" class="flex gap-2">
+                <input type="text" id="unlessInput" required placeholder="e.g., You won't pass unless you submit your essay." class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-purple-500" />
+                <button type="submit" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-purple-600 text-white hover:bg-purple-700 transition">Add</button>
+              </form>
+
+              <ul id="unlessBoardList" class="space-y-2"></ul>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative min-h-[260px] bg-slate-200">
+            <img
+              src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x700/7e22ce/ffffff?text=Exercise+%26+Fitness';"
+              alt="Person exercising regularly to stay fit"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- MODULE 3: GUIDED PRACTICE — PRACTICE EXERCISES 1 (15 MINS)                -->
+    <!-- ========================================================================= -->
+    <div id="module-3" class="module-section hidden stage-animate space-y-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800">
+            Module 3 &bull; Guided Practice (15 Mins)
+          </span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">
+            Practice Exercises 1
+          </h2>
+          <p class="text-sm sm:text-base text-slate-500 mt-1">
+            Complete each sentence using the correct Conditional form of the verb in parentheses.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="checkPracticeExercises()" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-600 text-white hover:bg-emerald-700 transition shadow-sm">Check Answers</button>
+          <button onclick="revealPracticeKey()" class="px-4 py-2.5 rounded-xl text-sm font-bold bg-indigo-50 text-indigo-700 hover:bg-indigo-100 border border-indigo-200 transition">Reveal Key</button>
+          <button onclick="resetPracticeExercises()" class="px-4 py-2.5 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition">Reset</button>
+        </div>
+      </div>
+
+      <div id="practiceScoreBanner" class="hidden rounded-2xl p-4 font-bold text-sm sm:text-base"></div>
+
+      <div id="practiceList" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- MODULE 4: INTERACTIVE GAMES (25 MINS) — 2 SWITCHABLE CLASSROOM GAMES      -->
+    <!-- ========================================================================= -->
+    <div id="module-4" class="module-section hidden stage-animate space-y-6">
+      <!-- Game Switcher Header -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-900">
+            Module 4 &bull; Interactive Games (25 Mins)
+          </span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">
+            Classroom Challenge Arena
+          </h2>
+        </div>
+
+        <div class="flex items-center gap-2 bg-white border border-slate-200 p-1.5 rounded-2xl shadow-sm self-start md:self-auto">
+          <button onclick="switchGame(1)" id="game-tab-1" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">
+            ⚡ Game 1: Clause Connector Sprint
+          </button>
+          <button onclick="switchGame(2)" id="game-tab-2" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">
+            🎡 Game 2: Campus Crisis Spin &amp; Speak
+          </button>
+        </div>
+      </div>
+
+      <!-- GAME 1: CLAUSE CONNECTOR SPRINT -->
+      <div id="game-panel-1" class="space-y-5 stage-animate">
+        <div class="bg-slate-900 text-white rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 shadow-sm">
+          <div class="flex items-center gap-4 sm:gap-6">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-slate-400 font-bold block">Round</span>
+              <span id="g1RoundDisplay" class="text-xl font-extrabold text-amber-400">1 / 2</span>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-slate-400 font-bold block">Score</span>
+              <span id="g1ScoreDisplay" class="text-xl font-extrabold text-emerald-400">0</span>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-slate-400 font-bold block">Streak</span>
+              <span id="g1StreakDisplay" class="text-xl font-extrabold text-indigo-300">0 🔥</span>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-slate-400 font-bold block">Time</span>
+              <span id="g1TimerDisplay" class="text-xl font-extrabold tabular-nums text-white">00:00</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button onclick="nextG1Round()" id="g1NextRoundBtn" class="hidden px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-500 text-slate-950 hover:bg-emerald-400 transition">Next Round &rarr;</button>
+            <button onclick="initGame1(1)" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-slate-200 hover:bg-slate-700 transition">Play Again</button>
+          </div>
+        </div>
+
+        <p class="text-sm font-semibold text-slate-600">
+          Click an <strong class="text-indigo-700">If / Unless Clause</strong> on the left, then click its matching <strong class="text-teal-700">Main Clause</strong> on the right!
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="space-y-3">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-indigo-700 px-1">If / Unless Clauses</h3>
+            <div id="g1LeftCol" class="space-y-3"></div>
+          </div>
+          <div class="space-y-3">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-teal-700 px-1">Main Clauses</h3>
+            <div id="g1RightCol" class="space-y-3"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GAME 2: CAMPUS CRISIS SPIN & SPEAK -->
+      <div id="game-panel-2" class="hidden space-y-6 stage-animate">
+        <!-- Team Scoreboard + 90s Timer -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-8 bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Team Scoreboard</span>
+              <button onclick="resetTeamScores()" class="text-xs font-semibold text-slate-400 hover:text-rose-600 transition">Reset Scores</button>
+            </div>
+            <div class="grid grid-cols-3 gap-3">
+              <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-3 text-center">
+                <span class="text-xs font-extrabold text-indigo-700 block">Team A</span>
+                <span id="teamScoreA" class="text-3xl font-extrabold text-slate-900 block my-1">0</span>
+                <div class="flex justify-center gap-1.5">
+                  <button onclick="adjustTeamScore('A', -1)" class="w-8 h-7 rounded-lg bg-white border border-indigo-200 text-indigo-700 font-bold hover:bg-indigo-100">-1</button>
+                  <button onclick="adjustTeamScore('A', 1)" class="w-8 h-7 rounded-lg bg-indigo-600 text-white font-bold hover:bg-indigo-700">+1</button>
+                </div>
+              </div>
+              <div class="bg-teal-50 border border-teal-200 rounded-xl p-3 text-center">
+                <span class="text-xs font-extrabold text-teal-700 block">Team B</span>
+                <span id="teamScoreB" class="text-3xl font-extrabold text-slate-900 block my-1">0</span>
+                <div class="flex justify-center gap-1.5">
+                  <button onclick="adjustTeamScore('B', -1)" class="w-8 h-7 rounded-lg bg-white border border-teal-200 text-teal-700 font-bold hover:bg-teal-100">-1</button>
+                  <button onclick="adjustTeamScore('B', 1)" class="w-8 h-7 rounded-lg bg-teal-600 text-white font-bold hover:bg-teal-700">+1</button>
+                </div>
+              </div>
+              <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-center">
+                <span class="text-xs font-extrabold text-amber-800 block">Team C</span>
+                <span id="teamScoreC" class="text-3xl font-extrabold text-slate-900 block my-1">0</span>
+                <div class="flex justify-center gap-1.5">
+                  <button onclick="adjustTeamScore('C', -1)" class="w-8 h-7 rounded-lg bg-white border border-amber-200 text-amber-800 font-bold hover:bg-amber-100">-1</button>
+                  <button onclick="adjustTeamScore('C', 1)" class="w-8 h-7 rounded-lg bg-amber-500 text-slate-950 font-bold hover:bg-amber-400">+1</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 90-Second Timer -->
+          <div class="lg:col-span-4 bg-slate-900 text-white rounded-2xl p-5 shadow-sm flex flex-col justify-between items-center text-center">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-amber-400">90-Second Speaking Timer</span>
+            <div id="crisisTimerDisplay" class="text-5xl font-extrabold tabular-nums my-2">01:30</div>
+            <div class="flex items-center gap-2">
+              <button onclick="toggleCrisisTimer()" id="crisisTimerBtn" class="px-5 py-2 rounded-xl text-sm font-bold bg-amber-500 text-slate-950 hover:bg-amber-400 transition">Start</button>
+              <button onclick="resetCrisisTimer()" class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-800 text-slate-200 hover:bg-slate-700 transition">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Crisis Card + Spinner -->
+        <div class="bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-5 relative min-h-[240px] bg-slate-200">
+              <img id="crisisImage" src="" alt="Campus crisis scenario" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent"></div>
+              <button onclick="spinCrisisCard()" class="absolute bottom-4 left-4 right-4 py-3 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg transition">
+                🎡 Spin Random Crisis Card
+              </button>
+            </div>
+
+            <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+              <div>
+                <span id="crisisBadge" class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-rose-100 text-rose-800">Crisis #1</span>
+                <h3 id="crisisTitle" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">The Missing Thesis File</h3>
+                <p id="crisisDesc" class="text-base sm:text-lg text-slate-600 mt-2 leading-relaxed"></p>
+              </div>
+
+              <div class="space-y-3">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Click each challenge badge as the active team speaks aloud:</span>
+                <div id="crisisBadgesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <!-- Rendered by JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- MODULE 5: FINAL MASTERY QUIZ (15 MINS) — 10 QUESTIONS + DASHBOARD         -->
+    <!-- ========================================================================= -->
+    <div id="module-5" class="module-section hidden stage-animate space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800">
+            Module 5 &bull; Final Mastery Quiz (15 Mins)
+          </span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">
+            Conditional Sentences Mastery Check
+          </h2>
+        </div>
+
+        <button onclick="resetMasteryQuiz()" class="px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition self-start sm:self-auto">
+          Retake Quiz
+        </button>
+      </div>
+
+      <!-- Quiz Active View -->
+      <div id="masteryQuizView" class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+        <!-- Progress Bar & Jump Pills -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between text-xs sm:text-sm font-bold text-slate-600">
+            <span id="mqProgressLabel">Question 1 of 10</span>
+            <span id="mqCategoryBadge" class="px-3 py-1 rounded-full text-xs font-extrabold bg-indigo-50 text-indigo-700">Zero Conditional</span>
+          </div>
+          <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+            <div id="mqProgressBar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 10%"></div>
+          </div>
+          <div id="mqJumpPills" class="flex flex-wrap gap-1.5 pt-1"></div>
+        </div>
+
+        <!-- Question Text -->
+        <div class="py-2">
+          <h3 id="mqQuestionText" class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900 leading-snug"></h3>
+        </div>
+
+        <!-- Options -->
+        <div id="mqOptionsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+
+        <!-- Instant Feedback Banner -->
+        <div id="mqFeedbackBanner" class="hidden rounded-2xl p-4 text-sm sm:text-base font-semibold"></div>
+
+        <!-- Prev / Next / Finish Controls -->
+        <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+          <button onclick="prevMasteryQ()" id="mqPrevBtn" class="px-4 py-2.5 rounded-xl text-sm font-bold border border-slate-200 text-slate-700 hover:bg-slate-50 disabled:opacity-40 transition">&larr; Previous</button>
+          <button onclick="nextMasteryQ()" id="mqNextBtn" class="px-6 py-2.5 rounded-xl text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition shadow-sm">Next Question &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Final Score Dashboard -->
+      <div id="masteryDashboardView" class="hidden bg-white border border-slate-200 rounded-3xl p-8 shadow-sm space-y-8 text-center">
+        <div class="space-y-2">
+          <span class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-emerald-100 text-emerald-800">Quiz Complete</span>
+          <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Your Mastery Dashboard</h3>
+          <div class="flex items-baseline justify-center gap-3 pt-2">
+            <span id="mqFinalScore" class="text-6xl font-extrabold text-indigo-600">0/10</span>
+            <span id="mqFinalPct" class="text-2xl font-bold text-slate-500">(0%)</span>
+          </div>
+        </div>
+
+        <div id="mqBreakdownGrid" class="grid grid-cols-2 sm:grid-cols-5 gap-4 max-w-4xl mx-auto"></div>
+
+        <div class="pt-2">
+          <button onclick="resetMasteryQuiz()" class="px-8 py-3.5 rounded-2xl text-base font-extrabold bg-indigo-600 text-white hover:bg-indigo-700 transition shadow-md">
+            Retake Mastery Quiz
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // ==================== GLOBAL NAVIGATION & TEACHER NOTES ====================
+    let currentModule = 1;
+    let currentStage = 1;
+    let currentCoreSlide = 1;
+
+    const teacherNotesMap = {
+      'm1-s1': {
+        title: "Module 1 • Stage 1: Warm-Up Vote (3 mins)",
+        script: "“Before we open our grammar slides, let’s dream a little. You get one free personal assistant for life—no strings attached. Raise your hand for the one you need most right now, and tell us why using ‘I would…’”",
+        tip: "Click each card as students raise hands to update the live bars. Use the Random Follow-Up button to elicit 2–3 spoken sentences."
+      },
+      'm1-s2': {
+        title: "Module 1 • Stage 2: Rapid Pair-Share (3 mins)",
+        script: "“Turn to the person next to you. You have exactly 60 seconds to answer two questions: If you had to leave your country and build a new life, where would you go, and what is the first thing you would do? Ready? Go!”",
+        tip: "Use the 3 sub-slides in order: Prompt -> 60s Sprint Timer -> Live Response Board to pin 3–4 partner answers."
+      },
+      'm1-s3': {
+        title: "Module 1 • Stage 3: Spot the Difference (4 mins)",
+        script: "“Look closely at these two sentences. Both are about the exact same English Grammar exam, yet the feeling is completely different. One is hopeful; the other is painful. Why? What changed in the verbs?”",
+        tip: "Add 2 student completions under each card first. Then toggle ‘Highlight Verbs’ ON and click the two analytical cards."
+      },
+      'm1-s4': {
+        title: "Module 1 • Stage 4: Grammar Discovery (2 mins)",
+        script: "“You just used three different types of Conditional Sentences without even opening a textbook. Let’s map out the patterns you already know—and test ourselves with a 3-question Quick Check!”",
+        tip: "Elicit Reality, Verb Pattern, and Type before clicking each cell to reveal."
+      },
+      'm2': {
+        title: "Module 2: Core Lesson Slides (30 mins)",
+        script: "“Now let’s formalize all four Conditional types plus ‘Unless’. Notice how each slide shows the exact verb formula and real-life examples.”",
+        tip: "Spend ~5 minutes per slide. On Slide 1, build comic timing with the Domino Effect. On Slide 6, collect 5 live student sentences using ‘unless’."
+      },
+      'm3': {
+        title: "Module 3: Guided Practice (15 mins)",
+        script: "“Let’s apply the rules to 5 exam-style sentences. Work with your partner for 5 minutes, then we’ll type the class answers together and check our grammar!”",
+        tip: "Use the Hint button if students hesitate on Question 2 (‘had had’) or Question 4 (‘would have had’)."
+      },
+      'm4': {
+        title: "Module 4: Interactive Games (25 mins)",
+        script: "“Time to put your grammar into action! First, let’s race the clock in Clause Connector Sprint. Then, we’ll divide into 3 teams for Campus Crisis Spin & Speak!”",
+        tip: "Spend ~10 mins on Game 1 (2 rounds) and ~15 mins on Game 2 (have each team spin a crisis and speak all 4 conditional types within 90 seconds)."
+      },
+      'm5': {
+        title: "Module 5: Final Mastery Quiz (15 mins)",
+        script: "“To wrap up our 100-minute session, let’s complete this 10-question Mastery Check covering Zero, First, Second, Third Conditionals, and Unless.”",
+        tip: "Have students vote on each answer before clicking so everyone sees the instant explanation and final category breakdown."
+      }
+    };
+
+    function goToModule(modNum) {
+      currentModule = modNum;
+      for (let i = 1; i <= 5; i++) {
+        const sec = document.getElementById(`module-${i}`);
+        const btn = document.getElementById(`mod-btn-${i}`);
+        const timePill = btn.querySelector('.mod-time');
+        if (i === modNum) {
+          sec.classList.remove('hidden');
+          btn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+          btn.classList.remove('bg-slate-100', 'text-slate-600', 'hover:bg-slate-200');
+          timePill.classList.add('bg-white/20', 'text-white');
+          timePill.classList.remove('bg-white', 'text-slate-600');
+        } else {
+          sec.classList.add('hidden');
+          btn.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+          btn.classList.add('bg-slate-100', 'text-slate-600', 'hover:bg-slate-200');
+          timePill.classList.remove('bg-white/20', 'text-white');
+          timePill.classList.add('bg-white', 'text-slate-600');
+        }
+      }
+      updateTeacherDrawerContent();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleTeacherDrawer(open) {
+      const overlay = document.getElementById('teacherDrawerOverlay');
+      const drawer = document.getElementById('teacherDrawer');
+      if (open) {
+        updateTeacherDrawerContent();
+        overlay.classList.remove('hidden');
+        drawer.classList.remove('translate-x-full');
+      } else {
+        overlay.classList.add('hidden');
+        drawer.classList.add('translate-x-full');
+      }
+    }
+
+    function updateTeacherDrawerContent() {
+      const key = currentModule === 1 ? `m1-s${currentStage}` : `m${currentModule}`;
+      const data = teacherNotesMap[key];
+      document.getElementById('drawerTitle').textContent = data.title;
+      document.getElementById('drawerScript').textContent = data.script;
+      document.getElementById('drawerTip').textContent = data.tip;
+    }
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function escapeHTML(str) {
+      return str.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    // ==================== MODULE 1: APPERCEPTION (INTACT) ====================
+    function goToStage(stageNum) {
+      currentStage = stageNum;
+      for (let i = 1; i <= 4; i++) {
+        const sec = document.getElementById(`stage-${i}`);
+        const btn = document.getElementById(`step-btn-${i}`);
+        const num = btn.querySelector('.step-num');
+        if (i === stageNum) {
+          sec.classList.remove('hidden');
+          btn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+          btn.classList.remove('bg-slate-100', 'text-slate-600', 'hover:bg-slate-200');
+          num.classList.add('bg-white/20', 'text-white');
+          num.classList.remove('bg-white', 'text-slate-700');
+        } else {
+          sec.classList.add('hidden');
+          btn.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+          btn.classList.add('bg-slate-100', 'text-slate-600', 'hover:bg-slate-200');
+          num.classList.remove('bg-white/20', 'text-white');
+          num.classList.add('bg-white', 'text-slate-700');
+        }
+      }
+      document.getElementById('prevStageBtn').disabled = stageNum === 1;
+      document.getElementById('nextStageBtn').textContent = stageNum === 4 ? 'Go to Core Lesson →' : 'Next Stage →';
+      document.getElementById('footerStageLabel').textContent = `Apperception Stage ${stageNum} of 4`;
+      updateTeacherDrawerContent();
+    }
+
+    function prevStage() { if (currentStage > 1) goToStage(currentStage - 1); }
+    function nextStage() {
+      if (currentStage < 4) goToStage(currentStage + 1);
+      else goToModule(2);
+    }
+
+    // Stage 1: Voting & 3-Min Timer
+    const votes = { chauffeur: 0, cook: 0, housekeeper: 0, gardener: 0 };
+    const followUpQuestions = [
+      "Why did you choose this specific role over the other three?",
+      "What would you do with all the extra free time every week?",
+      "How would this free service change your daily university routine?",
+      "If you could only keep this service for one semester, when would you use it most?",
+      "Would you share this service with your roommates or keep it to yourself?"
+    ];
+    let lastFollowUpIdx = -1;
+
+    function castVote(role) {
+      votes[role]++;
+      updateVoteUI();
+      const card = document.getElementById(`card-${role}`);
+      card.classList.remove('vote-pop');
+      void card.offsetWidth;
+      card.classList.add('vote-pop');
+    }
+
+    function updateVoteUI() {
+      const total = Object.values(votes).reduce((a, b) => a + b, 0);
+      document.getElementById('totalVotesLabel').textContent = `Total: ${total}`;
+      for (const role in votes) {
+        const count = votes[role];
+        const pct = total === 0 ? 0 : Math.round((count / total) * 100);
+        document.getElementById(`count-${role}`).textContent = `${count} ${count === 1 ? 'vote' : 'votes'}`;
+        document.getElementById(`pct-${role}`).textContent = `${pct}%`;
+        document.getElementById(`bar-${role}`).style.width = `${pct}%`;
+      }
+    }
+
+    function resetVotes() {
+      for (const role in votes) votes[role] = 0;
+      updateVoteUI();
+    }
+
+    function showRandomFollowUp() {
+      let idx;
+      do { idx = Math.floor(Math.random() * followUpQuestions.length); }
+      while (idx === lastFollowUpIdx && followUpQuestions.length > 1);
+      lastFollowUpIdx = idx;
+      document.getElementById('followUpText').textContent = `“${followUpQuestions[idx]}”`;
+    }
+
+    let timer1Seconds = 180;
+    let timer1Interval = null;
+    function updateTimer1Display() { document.getElementById('timer1Display').textContent = formatTime(timer1Seconds); }
+    function toggleTimer1() {
+      const btn = document.getElementById('timer1StartBtn');
+      if (timer1Interval) {
+        clearInterval(timer1Interval); timer1Interval = null; btn.textContent = 'Start';
+      } else {
+        if (timer1Seconds <= 0) timer1Seconds = 180;
+        btn.textContent = 'Pause';
+        timer1Interval = setInterval(() => {
+          if (timer1Seconds > 0) { timer1Seconds--; updateTimer1Display(); }
+          else { clearInterval(timer1Interval); timer1Interval = null; btn.textContent = 'Start'; }
+        }, 1000);
+      }
+    }
+    function resetTimer1() {
+      clearInterval(timer1Interval); timer1Interval = null; timer1Seconds = 180;
+      document.getElementById('timer1StartBtn').textContent = 'Start'; updateTimer1Display();
+    }
+    function adjustTimer1(delta) {
+      timer1Seconds = Math.max(0, timer1Seconds + delta); updateTimer1Display();
+    }
+
+    // Stage 2: Sub-Slides, 60s Timer & Response Board
+    let currentS2Slide = 1;
+    let s2VerbsHighlighted = false;
+    function goToS2Slide(slideNum) {
+      currentS2Slide = slideNum;
+      for (let i = 1; i <= 3; i++) {
+        const slideEl = document.getElementById(`s2-slide-${i}`);
+        const tabEl = document.getElementById(`s2-tab-${i}`);
+        if (i === slideNum) {
+          slideEl.classList.remove('hidden');
+          tabEl.classList.add('bg-teal-600', 'text-white', 'shadow-sm');
+          tabEl.classList.remove('text-slate-600', 'hover:bg-slate-100');
+        } else {
+          slideEl.classList.add('hidden');
+          tabEl.classList.remove('bg-teal-600', 'text-white', 'shadow-sm');
+          tabEl.classList.add('text-slate-600', 'hover:bg-slate-100');
+        }
+      }
+      document.getElementById('s2PrevBtn').disabled = slideNum === 1;
+      document.getElementById('s2NextBtn').disabled = slideNum === 3;
+    }
+    function prevS2Slide() { if (currentS2Slide > 1) goToS2Slide(currentS2Slide - 1); }
+    function nextS2Slide() { if (currentS2Slide < 3) goToS2Slide(currentS2Slide + 1); }
+
+    function toggleS2Verbs() {
+      s2VerbsHighlighted = !s2VerbsHighlighted;
+      const promptEl = document.getElementById('s2PromptText');
+      const btn = document.getElementById('s2VerbToggleBtn');
+      const txt = document.getElementById('s2VerbToggleText');
+      promptEl.classList.toggle('verbs-highlighted-s2', s2VerbsHighlighted);
+      txt.textContent = s2VerbsHighlighted ? 'Highlight Type 2 Verbs: ON' : 'Highlight Type 2 Verbs: OFF';
+      btn.classList.toggle('bg-teal-600', s2VerbsHighlighted);
+      btn.classList.toggle('text-white', s2VerbsHighlighted);
+      btn.classList.toggle('bg-white', !s2VerbsHighlighted);
+      btn.classList.toggle('text-teal-700', !s2VerbsHighlighted);
+    }
+
+    let timer2Seconds = 60;
+    let timer2Interval = null;
+    function updateTimer2Display() {
+      document.getElementById('timer2Display').textContent = formatTime(timer2Seconds);
+      const bar = document.getElementById('timer2Bar');
+      bar.style.width = `${(timer2Seconds / 60) * 100}%`;
+      bar.classList.toggle('bg-rose-500', timer2Seconds <= 10);
+      bar.classList.toggle('bg-teal-500', timer2Seconds > 10);
+    }
+    function toggleTimer2() {
+      const btn = document.getElementById('timer2StartBtn');
+      if (timer2Interval) {
+        clearInterval(timer2Interval); timer2Interval = null; btn.textContent = 'Start Timer';
+      } else {
+        if (timer2Seconds <= 0) timer2Seconds = 60;
+        btn.textContent = 'Pause';
+        timer2Interval = setInterval(() => {
+          if (timer2Seconds > 0) { timer2Seconds--; updateTimer2Display(); }
+          else { clearInterval(timer2Interval); timer2Interval = null; btn.textContent = 'Start Timer'; }
+        }, 1000);
+      }
+    }
+    function resetTimer2() {
+      clearInterval(timer2Interval); timer2Interval = null; timer2Seconds = 60;
+      document.getElementById('timer2StartBtn').textContent = 'Start Timer'; updateTimer2Display();
+    }
+
+    let pinnedResponses = [];
+    function pinResponse(event) {
+      event.preventDefault();
+      const nameInput = document.getElementById('studentNameInput');
+      const respInput = document.getElementById('studentResponseInput');
+      const text = respInput.value.trim();
+      if (!text) return;
+      pinnedResponses.unshift({ id: Date.now(), name: nameInput.value.trim() || 'Student', text });
+      nameInput.value = ''; respInput.value = ''; respInput.focus();
+      renderBoard();
+    }
+    function deleteResponse(id) { pinnedResponses = pinnedResponses.filter(i => i.id !== id); renderBoard(); }
+    function clearBoard() { pinnedResponses = []; renderBoard(); }
+    function renderBoard() {
+      const grid = document.getElementById('responseBoardGrid');
+      if (pinnedResponses.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-12 border-2 border-dashed border-slate-200 rounded-2xl text-slate-400 text-base font-medium">No responses pinned yet. Ask a pair to share their escape plan and pin it above!</div>`;
+        return;
+      }
+      grid.innerHTML = pinnedResponses.map(item => `
+        <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-6 flex flex-col justify-between gap-4 stage-animate shadow-sm">
+          <p class="text-slate-900 text-xl sm:text-2xl font-bold leading-snug"><span class="text-teal-700 font-extrabold">“I would</span> ${escapeHTML(item.text)}”</p>
+          <div class="flex items-center justify-between pt-3 border-t border-slate-200">
+            <span class="text-sm font-bold text-slate-600">— ${escapeHTML(item.name)}</span>
+            <button onclick="deleteResponse(${item.id})" class="text-xs font-semibold text-slate-400 hover:text-rose-600 transition">Remove</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Stage 3: Verb Highlight, Completions & Analytical Cards
+    let verbsHighlighted = false;
+    function toggleVerbHighlight() {
+      verbsHighlighted = !verbsHighlighted;
+      document.getElementById('sentenceCompareContainer').classList.toggle('verbs-highlighted', verbsHighlighted);
+      const btn = document.getElementById('highlightVerbsBtn');
+      document.getElementById('highlightVerbsText').textContent = verbsHighlighted ? 'Highlight Verbs: ON' : 'Highlight Verbs: OFF';
+      btn.classList.toggle('bg-indigo-600', verbsHighlighted);
+      btn.classList.toggle('text-white', verbsHighlighted);
+      btn.classList.toggle('bg-white', !verbsHighlighted);
+      btn.classList.toggle('text-indigo-700', !verbsHighlighted);
+    }
+
+    const examCompletions = { A: [], B: [] };
+    function addExamCompletion(event, side) {
+      event.preventDefault();
+      const input = document.getElementById(`examInput${side}`);
+      const val = input.value.trim();
+      if (!val) return;
+      examCompletions[side].push({ id: Date.now(), text: val });
+      input.value = ''; renderExamCompletions(side);
+    }
+    function removeExamCompletion(side, id) {
+      examCompletions[side] = examCompletions[side].filter(i => i.id !== id); renderExamCompletions(side);
+    }
+    function renderExamCompletions(side) {
+      const list = document.getElementById(`examList${side}`);
+      const prefix = side === 'A' ? 'I will' : 'I would have';
+      const badgeColor = side === 'A' ? 'text-teal-700 bg-teal-50 border-teal-100' : 'text-rose-700 bg-rose-50 border-rose-100';
+      list.innerHTML = examCompletions[side].map(item => `
+        <li class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-xl border ${badgeColor} text-sm font-medium stage-animate">
+          <span><strong class="font-bold">${prefix}</strong> ${escapeHTML(item.text)}</span>
+          <button onclick="removeExamCompletion('${side}', ${item.id})" class="text-xs opacity-60 hover:opacity-100 font-bold">&times;</button>
+        </li>
+      `).join('');
+    }
+    function toggleAnalyticalCard(num) {
+      const ans = document.getElementById(`qAnswer${num}`);
+      const badge = document.getElementById(`qBadge${num}`);
+      const isHidden = ans.classList.contains('hidden');
+      ans.classList.toggle('hidden', !isHidden);
+      badge.textContent = isHidden ? 'Revealed' : 'Click to Reveal';
+    }
+
+    // Stage 4: Discovery Table & Mini-Quiz
+    function revealCell(btn) { setCellState(btn, btn.getAttribute('data-revealed') !== 'true'); }
+    function setCellState(btn, show) {
+      btn.setAttribute('data-revealed', show ? 'true' : 'false');
+      btn.querySelector('.cell-hidden').classList.toggle('hidden', show);
+      btn.querySelector('.cell-shown').classList.toggle('hidden', !show);
+    }
+    function setAllDiscoveryCells(show) {
+      document.querySelectorAll('.discovery-cell').forEach(btn => setCellState(btn, show));
+    }
+
+    const quizData = [
+      { id: 1, sentence: "“If the lecturer cancels the 7 AM class tomorrow, I will sleep in.”", correct: 1, explanation: "Type 1: Real future possibility (Present Simple + will + V1)." },
+      { id: 2, sentence: "“If I had a million dollars right now, I would build a café on campus.”", correct: 2, explanation: "Type 2: Imaginary present situation (Past Simple + would + V1)." },
+      { id: 3, sentence: "“If we had backed up our thesis file, we wouldn’t have lost 10 pages.”", correct: 3, explanation: "Type 3: Past regret / unreal past (Past Perfect + would have + V3)." }
+    ];
+    let quizAnswers = {};
+    function selectQuizOption(qId, choice) { quizAnswers[qId] = choice; renderQuiz(); }
+    function resetQuiz() { quizAnswers = {}; renderQuiz(); }
+    function renderQuiz() {
+      const container = document.getElementById('quizContainer');
+      container.innerHTML = quizData.map(q => {
+        const chosen = quizAnswers[q.id];
+        const isCorrect = chosen === q.correct;
+        const buttonsHTML = [1, 2, 3].map(typeNum => {
+          let cls = "border-slate-200 bg-white text-slate-700 hover:bg-indigo-50 hover:border-indigo-300";
+          if (chosen === typeNum) cls = isCorrect ? "border-emerald-500 bg-emerald-600 text-white" : "border-rose-500 bg-rose-600 text-white";
+          return `<button onclick="selectQuizOption(${q.id}, ${typeNum})" class="flex-1 py-2 rounded-xl text-xs font-extrabold border-2 transition ${cls}">Type ${typeNum}</button>`;
+        }).join('');
+        let feedbackHTML = chosen !== undefined
+          ? (isCorrect ? `<p class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-2 rounded-lg">✓ Correct! ${q.explanation}</p>` : `<p class="text-xs font-bold text-rose-700 bg-rose-50 px-3 py-2 rounded-lg">✗ Not quite—look at the verb tense and try again!</p>`)
+          : '';
+        return `
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col justify-between gap-4">
+            <p class="text-sm sm:text-base font-bold text-slate-800 leading-snug">${q.sentence}</p>
+            <div class="space-y-2.5"><div class="flex gap-2">${buttonsHTML}</div>${feedbackHTML}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ==================== MODULE 2: CORE LESSON SLIDES ====================
+    function goToCoreSlide(n) {
+      currentCoreSlide = n;
+      for (let i = 1; i <= 6; i++) {
+        document.getElementById(`core-slide-${i}`).classList.toggle('hidden', i !== n);
+        const dot = document.getElementById(`core-dot-${i}`);
+        if (i === n) {
+          dot.classList.add('bg-indigo-600', 'text-white');
+          dot.classList.remove('bg-slate-100', 'text-slate-600', 'hover:bg-slate-200');
+        } else {
+          dot.classList.remove('bg-indigo-600', 'text-white');
+          dot.classList.add('bg-slate-100', 'text-slate-600', 'hover:bg-slate-200');
+        }
+      }
+      document.getElementById('coreSlideCounter').textContent = `Slide ${n} of 6`;
+      document.getElementById('corePrevBtn').disabled = n === 1;
+      document.getElementById('coreNextBtn').disabled = n === 6;
+    }
+    function prevCoreSlide() { if (currentCoreSlide > 1) goToCoreSlide(currentCoreSlide - 1); }
+    function nextCoreSlide() { if (currentCoreSlide < 6) goToCoreSlide(currentCoreSlide + 1); }
+
+    // Slide 1: Domino Effect
+    const dominoSteps = [
+      { num: 1, text: "“If I do my homework, I’ll get good grades.”", punch: false },
+      { num: 2, text: "“If I get good grades, you’ll send me to college.”", punch: false },
+      { num: 3, text: "“If I go to college, I’ll graduate and get a job.”", punch: false },
+      { num: 4, text: "“If I get a job, I might get fired.”", punch: false },
+      { num: 5, text: "“If I get fired, I could go bankrupt and lose everything.”", punch: false },
+      { num: 6, text: "“That’s why I didn’t do my homework!”", punch: true }
+    ];
+    let dominoCount = 1;
+    function renderDomino() {
+      const list = document.getElementById('dominoList');
+      list.innerHTML = dominoSteps.slice(0, dominoCount).map(step => `
+        <div class="stage-animate p-4 rounded-2xl border-2 flex items-center gap-4 ${step.punch ? 'bg-amber-50 border-amber-400 text-amber-950' : 'bg-slate-50 border-slate-200 text-slate-900'}">
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center font-extrabold text-sm shrink-0 ${step.punch ? 'bg-amber-500 text-slate-950' : 'bg-indigo-600 text-white'}">${step.punch ? '!' : step.num}</span>
+          <p class="text-base sm:text-lg font-bold">${step.text}</p>
+        </div>
+      `).join('');
+      document.getElementById('dominoNextBtn').disabled = dominoCount >= dominoSteps.length;
+    }
+    function revealNextDomino() { if (dominoCount < dominoSteps.length) { dominoCount++; renderDomino(); } }
+    function revealAllDomino() { dominoCount = dominoSteps.length; renderDomino(); }
+    function resetDomino() { dominoCount = 1; renderDomino(); }
+
+    // Slide 2: Zero Verbs Toggle
+    let zeroHighlighted = false;
+    function toggleZeroVerbs() {
+      zeroHighlighted = !zeroHighlighted;
+      document.getElementById('zeroExamplesBox').classList.toggle('verbs-highlighted-zero', zeroHighlighted);
+      document.getElementById('zeroVerbBtn').textContent = zeroHighlighted ? 'Highlight Verbs: ON' : 'Highlight Verbs: OFF';
+    }
+
+    // Slide 3: First Conditional Patterns
+    function showFirstPattern(mode) {
+      const isCan = mode === 'can';
+      document.getElementById('fp-content-can').classList.toggle('hidden', !isCan);
+      document.getElementById('fp-content-imp').classList.toggle('hidden', isCan);
+      document.getElementById('fp-btn-can').className = isCan ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-teal-600 text-white transition' : 'px-3 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 transition';
+      document.getElementById('fp-btn-imp').className = !isCan ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-teal-600 text-white transition' : 'px-3 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 transition';
+    }
+
+    // Slide 6: Unless Flip Cards & 5-Example Board
+    const unlessCardState = { 1: false, 2: false };
+    const unlessCardContent = {
+      1: {
+        unless: '“You don&rsquo;t get fit <span class="px-1.5 py-0.5 rounded bg-purple-200 text-purple-950">unless</span> you exercise regularly.”',
+        ifnot: '“You don&rsquo;t get fit <span class="px-1.5 py-0.5 rounded bg-indigo-200 text-indigo-950">if you don&rsquo;t</span> exercise regularly.”'
+      },
+      2: {
+        unless: '“I won&rsquo;t go there <span class="px-1.5 py-0.5 rounded bg-purple-200 text-purple-950">unless</span> we take a taxi.”',
+        ifnot: '“I won&rsquo;t go there <span class="px-1.5 py-0.5 rounded bg-indigo-200 text-indigo-950">if we don&rsquo;t</span> take a taxi.”'
+      }
+    };
+    function flipUnlessCard(n) {
+      unlessCardState[n] = !unlessCardState[n];
+      document.getElementById(`unless-tag-${n}`).textContent = unlessCardState[n] ? 'Using IF ... NOT' : 'Using UNLESS';
+      document.getElementById(`unless-text-${n}`).innerHTML = unlessCardState[n] ? unlessCardContent[n].ifnot : unlessCardContent[n].unless;
+    }
+
+    let unlessSentences = [];
+    function addUnlessSentence(e) {
+      e.preventDefault();
+      const input = document.getElementById('unlessInput');
+      const val = input.value.trim();
+      if (!val) return;
+      unlessSentences.push({ id: Date.now(), text: val });
+      input.value = '';
+      renderUnlessBoard();
+    }
+    function removeUnlessSentence(id) { unlessSentences = unlessSentences.filter(s => s.id !== id); renderUnlessBoard(); }
+    function clearUnlessBoard() { unlessSentences = []; renderUnlessBoard(); }
+    function renderUnlessBoard() {
+      document.getElementById('unlessCounter').textContent = `${unlessSentences.length} / 5`;
+      const list = document.getElementById('unlessBoardList');
+      if (unlessSentences.length === 0) {
+        list.innerHTML = `<li class="text-xs text-slate-400 italic">No examples added yet. Let’s build 5 together!</li>`;
+        return;
+      }
+      list.innerHTML = unlessSentences.map((item, idx) => {
+        const highlighted = escapeHTML(item.text).replace(/\b(unless)\b/gi, '<span class="px-1.5 py-0.5 rounded bg-purple-200 text-purple-950 font-extrabold">$1</span>');
+        return `
+          <li class="flex items-center justify-between gap-2 bg-white border border-purple-200 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 stage-animate">
+            <span><strong class="text-purple-700 mr-1.5">${idx + 1}.</strong>${highlighted}</span>
+            <button onclick="removeUnlessSentence(${item.id})" class="text-slate-400 hover:text-rose-600 font-bold">&times;</button>
+          </li>
+        `;
+      }).join('');
+    }
+
+    // ==================== MODULE 3: GUIDED PRACTICE (5 EXERCISES) ====================
+    const practiceItems = [
+      {
+        id: 1,
+        before: "If you ask him, he",
+        after: "(take) you to the airport.",
+        accepted: ["will take", "'ll take"],
+        displayKey: "will take",
+        hint: "Type 1 (First Conditional): If + Present Simple, will + V1.",
+        explanation: "Real future possibility -> 'will take'."
+      },
+      {
+        id: 2,
+        before: "The view was wonderful. If I",
+        after: "(have) a camera with me, I would have taken some photographs.",
+        accepted: ["had had", "'d had"],
+        displayKey: "had had",
+        hint: "Type 3 (Third Conditional): If + Past Perfect (had + V3), would have + V3.",
+        explanation: "Past Perfect of 'have' is 'had had' (auxiliary 'had' + past participle 'had')."
+      },
+      {
+        id: 3,
+        before: "You know that I can’t afford this ring. If I earned more, I",
+        after: "(buy) you the whole world.",
+        accepted: ["would buy", "'d buy"],
+        displayKey: "would buy",
+        hint: "Type 2 (Second Conditional): If + Past Simple, would + V1.",
+        explanation: "Unreal present situation -> 'would buy'."
+      },
+      {
+        id: 4,
+        before: "It’s a pity I didn’t go to Spain last summer. If I had gone there, I",
+        after: "(have) a chance to use my Spanish.",
+        accepted: ["would have had", "'d have had"],
+        displayKey: "would have had",
+        hint: "Type 3 (Third Conditional): If + Past Perfect, would have + V3.",
+        explanation: "Unreal past result -> 'would have had'."
+      },
+      {
+        id: 5,
+        before: "If I were you, I",
+        after: "(take) your neighbour to court.",
+        accepted: ["would take", "'d take"],
+        displayKey: "would take",
+        hint: "Type 2 (Second Conditional): Advice using 'If I were you, I would + V1'.",
+        explanation: "Hypothetical advice -> 'would take'."
+      }
+    ];
+
+    function renderPracticeExercises() {
+      const container = document.getElementById('practiceList');
+      container.innerHTML = practiceItems.map(item => `
+        <div id="prac-card-${item.id}" class="bg-white border-2 border-slate-200 rounded-2xl p-5 sm:p-6 shadow-sm space-y-3 transition">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Exercise ${item.id}</span>
+            <button onclick="togglePracticeHint(${item.id})" class="self-start sm:self-auto px-3 py-1 rounded-lg text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 transition">💡 Hint</button>
+          </div>
+          <p class="text-lg sm:text-xl font-bold text-slate-900 leading-relaxed">
+            ${item.before}
+            <input
+              type="text"
+              id="prac-input-${item.id}"
+              placeholder="type verb..."
+              class="mx-1.5 my-1 px-3 py-1.5 w-44 sm:w-52 rounded-xl border-2 border-indigo-200 bg-indigo-50/40 text-indigo-900 font-extrabold text-base sm:text-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white"
+            />
+            ${item.after}
+          </p>
+          <p id="prac-hint-${item.id}" class="hidden text-xs sm:text-sm font-semibold text-amber-900 bg-amber-50 px-3.5 py-2 rounded-xl border border-amber-200">${item.hint}</p>
+          <p id="prac-fb-${item.id}" class="hidden text-xs sm:text-sm font-bold px-3.5 py-2 rounded-xl"></p>
+        </div>
+      `).join('');
+    }
+
+    function togglePracticeHint(id) {
+      document.getElementById(`prac-hint-${id}`).classList.toggle('hidden');
+    }
+
+    function checkPracticeExercises() {
+      let score = 0;
+      practiceItems.forEach(item => {
+        const input = document.getElementById(`prac-input-${item.id}`);
+        const card = document.getElementById(`prac-card-${item.id}`);
+        const fb = document.getElementById(`prac-fb-${item.id}`);
+        const val = input.value.trim().toLowerCase().replace(/\s+/g, ' ');
+        const ok = item.accepted.includes(val);
+        if (ok) score++;
+
+        card.classList.remove('border-slate-200', 'border-emerald-400', 'border-rose-400');
+        card.classList.add(ok ? 'border-emerald-400' : 'border-rose-400');
+        fb.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-800', 'bg-rose-50', 'text-rose-800');
+        if (ok) {
+          fb.classList.add('bg-emerald-50', 'text-emerald-800');
+          fb.textContent = `✓ Correct! ${item.explanation}`;
+        } else {
+          fb.classList.add('bg-rose-50', 'text-rose-800');
+          fb.textContent = `✗ Expected: "${item.displayKey}". ${item.explanation}`;
+        }
+      });
+
+      const banner = document.getElementById('practiceScoreBanner');
+      banner.classList.remove('hidden', 'bg-emerald-100', 'text-emerald-900', 'bg-amber-100', 'text-amber-900');
+      banner.classList.add(score === 5 ? 'bg-emerald-100' : 'bg-amber-100', score === 5 ? 'text-emerald-900' : 'text-amber-900');
+      banner.textContent = score === 5 ? `🎉 Perfect Score: 5 / 5! Every conditional form is spot-on.` : `Score: ${score} / 5. Review the explanations below and try again!`;
+    }
+
+    function revealPracticeKey() {
+      practiceItems.forEach(item => {
+        document.getElementById(`prac-input-${item.id}`).value = item.displayKey;
+      });
+      checkPracticeExercises();
+    }
+
+    function resetPracticeExercises() {
+      document.getElementById('practiceScoreBanner').classList.add('hidden');
+      renderPracticeExercises();
+    }
+
+    // ==================== MODULE 4: INTERACTIVE GAMES ====================
+    function switchGame(num) {
+      document.getElementById('game-panel-1').classList.toggle('hidden', num !== 1);
+      document.getElementById('game-panel-2').classList.toggle('hidden', num !== 2);
+      document.getElementById('game-tab-1').className = num === 1 ? 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-sm transition' : 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 transition';
+      document.getElementById('game-tab-2').className = num === 2 ? 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-sm transition' : 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 transition';
+    }
+
+    // GAME 1: CLAUSE CONNECTOR SPRINT (2 ROUNDS x 6 PAIRS)
+    const g1Rounds = {
+      1: [
+        { id: 'r1-1', left: "If you heat ice to 0°C,", right: "it melts into water.", type: "Type 0" },
+        { id: 'r1-2', left: "If I pass my exams,", right: "my parents will buy me a scooter.", type: "Type 1" },
+        { id: 'r1-3', left: "If you see him today,", right: "tell him to give me a ring.", type: "Type 1 (Imp)" },
+        { id: 'r1-4', left: "If I were you,", right: "I would study more.", type: "Type 2" },
+        { id: 'r1-5', left: "If I hadn't broken my leg,", right: "I would have gone skiing.", type: "Type 3" },
+        { id: 'r1-6', left: "You don't get fit", right: "unless you exercise regularly.", type: "Unless" }
+      ],
+      2: [
+        { id: 'r2-1', left: "If you want to study in the USA,", right: "you have to pass an English exam.", type: "Type 0" },
+        { id: 'r2-2', left: "If we save enough money,", right: "we can go on holiday.", type: "Type 1 (Can)" },
+        { id: 'r2-3', left: "If I earned more money,", right: "I would buy you the whole world.", type: "Type 2" },
+        { id: 'r2-4', left: "If I had had a camera,", right: "I would have taken photographs.", type: "Type 3" },
+        { id: 'r2-5', left: "If I had gone to Spain,", right: "I would have used my Spanish.", type: "Type 3" },
+        { id: 'r2-6', left: "I won't go there", right: "unless we take a taxi.", type: "Unless" }
+      ]
+    };
+
+    let g1Round = 1, g1Score = 0, g1Streak = 0, g1Seconds = 0, g1Timer = null;
+    let g1SelectedLeft = null, g1Matched = new Set();
+
+    function shuffleArr(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function initGame1(roundNum) {
+      g1Round = roundNum;
+      if (roundNum === 1) { g1Score = 0; g1Streak = 0; g1Seconds = 0; }
+      g1SelectedLeft = null;
+      g1Matched = new Set();
+      document.getElementById('g1NextRoundBtn').classList.add('hidden');
+
+      clearInterval(g1Timer);
+      g1Timer = setInterval(() => {
+        g1Seconds++;
+        document.getElementById('g1TimerDisplay').textContent = formatTime(g1Seconds);
+      }, 1000);
+
+      updateG1Stats();
+      renderG1Columns();
+    }
+
+    function updateG1Stats() {
+      document.getElementById('g1RoundDisplay').textContent = `${g1Round} / 2`;
+      document.getElementById('g1ScoreDisplay').textContent = g1Score;
+      document.getElementById('g1StreakDisplay').textContent = `${g1Streak} 🔥`;
+    }
+
+    function renderG1Columns() {
+      const pairs = g1Rounds[g1Round];
+      const leftShuffled = shuffleArr(pairs);
+      const rightShuffled = shuffleArr(pairs);
+
+      document.getElementById('g1LeftCol').innerHTML = leftShuffled.map(p => `
+        <button onclick="selectG1Left('${p.id}')" id="g1-l-${p.id}" class="g1-left-btn w-full text-left p-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-indigo-400 font-bold text-slate-800 text-sm sm:text-base transition shadow-sm">
+          ${p.left}
+        </button>
+      `).join('');
+
+      document.getElementById('g1RightCol').innerHTML = rightShuffled.map(p => `
+        <button onclick="selectG1Right('${p.id}')" id="g1-r-${p.id}" class="g1-right-btn w-full text-left p-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-teal-400 font-bold text-slate-800 text-sm sm:text-base transition shadow-sm">
+          ${p.right}
+        </button>
+      `).join('');
+    }
+
+    function selectG1Left(id) {
+      if (g1Matched.has(id)) return;
+      g1SelectedLeft = id;
+      document.querySelectorAll('.g1-left-btn').forEach(b => {
+        if (!b.disabled) b.classList.remove('border-indigo-600', 'bg-indigo-50', 'ring-2', 'ring-indigo-300');
+      });
+      const el = document.getElementById(`g1-l-${id}`);
+      el.classList.add('border-indigo-600', 'bg-indigo-50', 'ring-2', 'ring-indigo-300');
+    }
+
+    function selectG1Right(id) {
+      if (!g1SelectedLeft || g1Matched.has(id)) return;
+      const leftEl = document.getElementById(`g1-l-${g1SelectedLeft}`);
+      const rightEl = document.getElementById(`g1-r-${id}`);
+
+      if (g1SelectedLeft === id) {
+        g1Matched.add(id);
+        g1Streak++;
+        g1Score += 10 + (g1Streak * 2);
+        [leftEl, rightEl].forEach(el => {
+          el.disabled = true;
+          el.className = 'w-full text-left p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-emerald-900 font-bold text-sm sm:text-base transition opacity-90';
+        });
+        g1SelectedLeft = null;
+        if (g1Matched.size === g1Rounds[g1Round].length) {
+          clearInterval(g1Timer);
+          if (g1Round === 1) document.getElementById('g1NextRoundBtn').classList.remove('hidden');
+        }
+      } else {
+        g1Streak = 0;
+        [leftEl, rightEl].forEach(el => {
+          el.classList.add('shake-wrong', 'border-rose-500', 'bg-rose-50');
+          setTimeout(() => el.classList.remove('shake-wrong', 'border-rose-500', 'bg-rose-50'), 400);
+        });
+      }
+      updateG1Stats();
+    }
+
+    function nextG1Round() { initGame1(2); }
+
+    // GAME 2: CAMPUS CRISIS SPIN & SPEAK
+    const crisisScenarios = [
+      {
+        num: 1, title: "The Missing Thesis File",
+        desc: "Tomorrow at 8 AM is the final deadline for your group research paper. Tonight at 10 PM, the group leader’s laptop crashes, and nobody backed up the file to Google Drive!",
+        img: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80",
+        fallback: "https://placehold.co/900x700/be123c/ffffff?text=Missing+Thesis+File"
+      },
+      {
+        num: 2, title: "The Event Budget Disaster",
+        desc: "You are the committee for an English Department seminar happening in 3 days. Your main sponsor just canceled their funding, leaving you short of 5 million rupiah!",
+        img: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80",
+        fallback: "https://placehold.co/900x700/d97706/ffffff?text=Event+Budget+Disaster"
+      },
+      {
+        num: 3, title: "The Group Project Ghoster",
+        desc: "One member of your presentation group hasn't replied to WhatsApp for two weeks. The presentation is in 2 hours, and they are holding the main slides!",
+        img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80",
+        fallback: "https://placehold.co/900x700/4f46e5/ffffff?text=Group+Project+Ghoster"
+      },
+      {
+        num: 4, title: "The Wrong Exam Room",
+        desc: "You arrive on campus 10 minutes before your final exam, only to realize the schedule was updated last night. The exam is at another building 30 minutes away, and it's pouring rain!",
+        img: "https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=900&q=80",
+        fallback: "https://placehold.co/900x700/0f766e/ffffff?text=Wrong+Exam+Room"
+      }
+    ];
+    let currentCrisisIdx = 0;
+    let crisisChecked = [false, false, false, false];
+    const teamScores = { A: 0, B: 0, C: 0 };
+
+    function adjustTeamScore(team, delta) {
+      teamScores[team] = Math.max(0, teamScores[team] + delta);
+      document.getElementById(`teamScore${team}`).textContent = teamScores[team];
+    }
+    function resetTeamScores() {
+      ['A', 'B', 'C'].forEach(t => { teamScores[t] = 0; document.getElementById(`teamScore${t}`).textContent = '0'; });
+    }
+
+    function renderCrisisCard() {
+      const c = crisisScenarios[currentCrisisIdx];
+      const img = document.getElementById('crisisImage');
+      img.src = c.img;
+      img.onerror = () => { img.onerror = null; img.src = c.fallback; };
+      document.getElementById('crisisBadge').textContent = `Crisis #${c.num}`;
+      document.getElementById('crisisTitle').textContent = c.title;
+      document.getElementById('crisisDesc').textContent = c.desc;
+
+      const badges = [
+        { label: "Type 0: The Rule", sub: "General campus truth", color: "amber" },
+        { label: "Type 1: Action Plan", sub: "Realistic next step", color: "teal" },
+        { label: "Type 2: Dream Fix", sub: "Imaginary solution", color: "indigo" },
+        { label: "Type 3: Past Regret", sub: "What went wrong", color: "rose" }
+      ];
+
+      document.getElementById('crisisBadgesGrid').innerHTML = badges.map((b, i) => `
+        <button onclick="toggleCrisisBadge(${i})" class="text-left p-4 rounded-2xl border-2 transition flex items-center justify-between ${crisisChecked[i] ? 'bg-emerald-50 border-emerald-500 text-emerald-900' : 'bg-slate-50 border-slate-200 hover:border-indigo-300 text-slate-800'}">
+          <div>
+            <div class="font-extrabold text-sm">${b.label}</div>
+            <div class="text-xs opacity-75">${b.sub}</div>
+          </div>
+          <span class="w-7 h-7 rounded-full flex items-center justify-center font-extrabold text-sm ${crisisChecked[i] ? 'bg-emerald-600 text-white' : 'bg-white border border-slate-300 text-slate-400'}">${crisisChecked[i] ? '✓' : '+'}</span>
+        </button>
+      `).join('');
+    }
+
+    function toggleCrisisBadge(idx) {
+      crisisChecked[idx] = !crisisChecked[idx];
+      renderCrisisCard();
+    }
+
+    function spinCrisisCard() {
+      currentCrisisIdx = (currentCrisisIdx + 1) % crisisScenarios.length;
+      crisisChecked = [false, false, false, false];
+      resetCrisisTimer();
+      renderCrisisCard();
+    }
+
+    let crisisTimerSec = 90, crisisTimerInt = null;
+    function toggleCrisisTimer() {
+      const btn = document.getElementById('crisisTimerBtn');
+      if (crisisTimerInt) {
+        clearInterval(crisisTimerInt); crisisTimerInt = null; btn.textContent = 'Start';
+      } else {
+        if (crisisTimerSec <= 0) crisisTimerSec = 90;
+        btn.textContent = 'Pause';
+        crisisTimerInt = setInterval(() => {
+          if (crisisTimerSec > 0) { crisisTimerSec--; document.getElementById('crisisTimerDisplay').textContent = formatTime(crisisTimerSec); }
+          else { clearInterval(crisisTimerInt); crisisTimerInt = null; btn.textContent = 'Start'; }
+        }, 1000);
+      }
+    }
+    function resetCrisisTimer() {
+      clearInterval(crisisTimerInt); crisisTimerInt = null; crisisTimerSec = 90;
+      document.getElementById('crisisTimerBtn').textContent = 'Start';
+      document.getElementById('crisisTimerDisplay').textContent = '01:30';
+    }
+
+    // ==================== MODULE 5: FINAL MASTERY QUIZ (10 QUESTIONS) ====================
+    const masteryQuestions = [
+      { cat: "Zero", q: "If you heat water to 100°C, it _______.", opts: ["boils", "will boil", "would boil", "boiled"], ans: 0, exp: "Zero Conditional uses Present Simple in both clauses for scientific facts." },
+      { cat: "Zero", q: "If students want to study in the USA, they _______ pass an English exam.", opts: ["will had to", "have to", "would have to", "had to"], ans: 1, exp: "Zero Conditional describes general rules where one event always follows another." },
+      { cat: "First", q: "If we save enough money this semester, we _______ on holiday.", opts: ["can go", "went", "would have gone", "could went"], ans: 0, exp: "First Conditional can use modal 'can + infinitive' in the main clause." },
+      { cat: "First", q: "If you see the professor before class, _______ him to check his email.", opts: ["will tell", "told", "tell", "would tell"], ans: 2, exp: "First Conditional can use an imperative verb ('tell') in the main clause." },
+      { cat: "Second", q: "If I _______ you, I would start writing the thesis outline tonight.", opts: ["am", "was been", "were", "had been"], ans: 2, exp: "Second Conditional uses subjunctive 'were' for impossible present advice ('If I were you')." },
+      { cat: "Second", q: "If I had enough money right now, I _______ a new car.", opts: ["will buy", "would buy", "bought", "would have bought"], ans: 1, exp: "Second Conditional: If + Past Simple, would + infinitive." },
+      { cat: "Third", q: "If I _______ a camera with me yesterday, I would have taken photographs.", opts: ["had", "have had", "had had", "would have"], ans: 2, exp: "Third Conditional requires Past Perfect ('had had' = had + V3 of have)." },
+      { cat: "Third", q: "If I hadn't broken my leg last winter, I _______ skiing.", opts: ["would go", "will have gone", "went", "would have gone"], ans: 3, exp: "Third Conditional: If + Past Perfect, would have + V3 for unreal past results." },
+      { cat: "Unless", q: "Choose the exact equivalent of: “You don't get fit if you don't exercise regularly.”", opts: ["You don't get fit unless you don't exercise regularly.", "You don't get fit unless you exercise regularly.", "You get fit unless you exercise regularly.", "Unless you don't exercise, you get fit."], ans: 1, exp: "'Unless' already means 'if ... not', so use an affirmative verb after it." },
+      { cat: "Unless", q: "Choose the exact equivalent of: “I won't go there unless we take a taxi.”", opts: ["I won't go there if we take a taxi.", "I will go there if we don't take a taxi.", "I won't go there if we don't take a taxi.", "I wouldn't go there if we didn't take a taxi."], ans: 2, exp: "'Unless we take a taxi' = 'if we don't take a taxi'." }
+    ];
+
+    let mqIndex = 0;
+    let mqAnswers = new Array(10).fill(null);
+
+    function renderMasteryQuestion() {
+      const q = masteryQuestions[mqIndex];
+      document.getElementById('mqProgressLabel').textContent = `Question ${mqIndex + 1} of 10`;
+      document.getElementById('mqCategoryBadge').textContent = `${q.cat} Conditional`;
+      document.getElementById('mqProgressBar').style.width = `${((mqIndex + 1) / 10) * 100}%`;
+      document.getElementById('mqQuestionText').textContent = q.q;
+
+      // Jump pills
+      document.getElementById('mqJumpPills').innerHTML = masteryQuestions.map((_, i) => {
+        let cls = 'bg-slate-100 text-slate-600';
+        if (i === mqIndex) cls = 'bg-indigo-600 text-white ring-2 ring-indigo-300';
+        else if (mqAnswers[i] !== null) cls = mqAnswers[i] === masteryQuestions[i].ans ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800';
+        return `<button onclick="jumpMasteryQ(${i})" class="w-8 h-8 rounded-lg text-xs font-extrabold transition ${cls}">${i + 1}</button>`;
+      }).join('');
+
+      // Options
+      const chosen = mqAnswers[mqIndex];
+      document.getElementById('mqOptionsGrid').innerHTML = q.opts.map((opt, idx) => {
+        let cls = 'border-slate-200 bg-slate-50 hover:border-indigo-400 hover:bg-indigo-50/50 text-slate-800';
+        if (chosen !== null) {
+          if (idx === q.ans) cls = 'border-emerald-500 bg-emerald-50 text-emerald-900 ring-2 ring-emerald-200';
+          else if (idx === chosen) cls = 'border-rose-500 bg-rose-50 text-rose-900';
+          else cls = 'border-slate-200 bg-white text-slate-400 opacity-60';
+        }
+        return `
+          <button onclick="selectMasteryOpt(${idx})" class="text-left p-4 sm:p-5 rounded-2xl border-2 font-bold text-base sm:text-lg transition ${cls}">
+            <span class="inline-block w-7 h-7 rounded-lg bg-white border border-slate-200 text-center leading-7 text-xs font-extrabold mr-3 text-slate-600">${String.fromCharCode(65 + idx)}</span>
+            ${opt}
+          </button>
+        `;
+      }).join('');
+
+      // Feedback
+      const fb = document.getElementById('mqFeedbackBanner');
+      if (chosen !== null) {
+        const ok = chosen === q.ans;
+        fb.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-900', 'border-emerald-200', 'bg-rose-50', 'text-rose-900', 'border-rose-200');
+        fb.classList.add('border', ok ? 'bg-emerald-50' : 'bg-rose-50', ok ? 'text-emerald-900' : 'text-rose-900', ok ? 'border-emerald-200' : 'border-rose-200');
+        fb.textContent = ok ? `✓ Correct! ${q.exp}` : `✗ Not quite. ${q.exp}`;
+      } else {
+        fb.classList.add('hidden');
+      }
+
+      document.getElementById('mqPrevBtn').disabled = mqIndex === 0;
+      document.getElementById('mqNextBtn').textContent = mqIndex === 9 ? 'View Score Dashboard →' : 'Next Question →';
+    }
+
+    function selectMasteryOpt(idx) {
+      mqAnswers[mqIndex] = idx;
+      renderMasteryQuestion();
+    }
+    function jumpMasteryQ(i) { mqIndex = i; renderMasteryQuestion(); }
+    function prevMasteryQ() { if (mqIndex > 0) { mqIndex--; renderMasteryQuestion(); } }
+    function nextMasteryQ() {
+      if (mqIndex < 9) { mqIndex++; renderMasteryQuestion(); }
+      else showMasteryDashboard();
+    }
+
+    function showMasteryDashboard() {
+      document.getElementById('masteryQuizView').classList.add('hidden');
+      document.getElementById('masteryDashboardView').classList.remove('hidden');
+
+      let total = 0;
+      const cats = { Zero: 0, First: 0, Second: 0, Third: 0, Unless: 0 };
+      masteryQuestions.forEach((q, i) => {
+        if (mqAnswers[i] === q.ans) { total++; cats[q.cat]++; }
+      });
+
+      document.getElementById('mqFinalScore').textContent = `${total}/10`;
+      document.getElementById('mqFinalPct').textContent = `(${total * 10}%)`;
+
+      document.getElementById('mqBreakdownGrid').innerHTML = Object.entries(cats).map(([name, val]) => `
+        <div class="p-4 rounded-2xl border-2 ${val === 2 ? 'bg-emerald-50 border-emerald-200' : 'bg-slate-50 border-slate-200'}">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500">${name}</div>
+          <div class="text-2xl font-extrabold mt-1 ${val === 2 ? 'text-emerald-700' : 'text-slate-800'}">${val} / 2</div>
+        </div>
+      `).join('');
+    }
+
+    function resetMasteryQuiz() {
+      mqIndex = 0;
+      mqAnswers = new Array(10).fill(null);
+      document.getElementById('masteryDashboardView').classList.add('hidden');
+      document.getElementById('masteryQuizView').classList.remove('hidden');
+      renderMasteryQuestion();
+    }
+
+    // ==================== INITIALIZE ALL MODULES ====================
+    window.onload = function () {
+      goToModule(1);
+      goToStage(1);
+      goToS2Slide(1);
+      renderBoard();
+      renderQuiz();
+
+      goToCoreSlide(1);
+      renderDomino();
+      renderUnlessBoard();
+
+      renderPracticeExercises();
+
+      switchGame(1);
+      initGame1(1);
+      renderCrisisCard();
+
+      renderMasteryQuestion();
+    };
+  </script>
+</body>
+</html>
